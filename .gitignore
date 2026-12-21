@@ -14,6 +14,7 @@ Desktop.ini
 
 # EDA temporary & auto-backup files (Altium / KiCad / Cadence)
 History/
+.history/
 __Previews/
 *.SchDocPreview
 *.PcbDocPreview

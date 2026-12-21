@@ -1,0 +1,356 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "04d35a46-28d8-44f9-916c-9f7ec8442a09")
+	(paper "A4")
+	(title_block
+		(title "9C-U-TPS RK3576 Core BaseBoard (Top Sheet)")
+		(date "2026-12-21")
+		(rev "V03")
+		(company "Hunan Jiuchen Intelligent Medical Equipment Co., Ltd.")
+		(comment 1 "Part Number: 101004000309")
+		(comment 2 "4-Layer PCB (99.17x99.15 mm, 406 parts, 304 IPC-D-356A nets) | Seahan1/kicad-agent")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 22.86 25.4)
+		(end 274.32 162.56)
+		(stroke
+			(width 0.2032)
+			(type dash)
+			(color 70 155 240 0.9)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8caa3d68-ef3d-4c81-8773-821b2b89394d")
+	)
+	(text "12V/5V/3.3V/1.8V Power Tree, RTC\n(U100/Y100/BAT1), Decoupling & Mounting\n(196 components)"
+		(exclude_from_sim no)
+		(at 157.48 43.18 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+			)
+			(justify left top)
+		)
+		(uuid "078844eb-3865-4b77-b81d-4389acaee708")
+	)
+	(text "9C-U-TPS RK3576 Core BaseBoard Architecture (5 Functional Sub-Sheets)"
+		(exclude_from_sim no)
+		(at 25.4 26.924 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+				(color 96 180 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "09272821-4941-4cd6-9faa-d5a5c2e22677")
+	)
+	(text "9C-U-TPS RK3576 CORE BASEBOARD (101004000309 V03 - Seahan1/kicad-agent):\n- Pin-attached inline passives (eDP AC caps, PHY/RS232 series R/C), wired crystal oscillators (X1/X2/Y100), real FET/BJT stages.\n- 100% IPC-D-356A fidelity (406 parts, 304 nets) + full BOM MPN/Description fields + USB2 oblong slots + U200/201/300 MHs.\n- 4-Layer JLC04161H-7628 stackup + In1.Cu GND & In2.Cu 6-island split power zones (medical safety & SI review required)."
+		(exclude_from_sim no)
+		(at 22.86 167.64 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+				(color 96 180 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "19254b60-dfa1-43f5-9aa0-428ae6baffb3")
+	)
+	(text "406 Components | 304 IPC-D-356A Verified Nets | JLC 4L Stackup"
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 140 175 215 1)
+			)
+			(justify left top)
+		)
+		(uuid "4344d4a1-d87f-4d47-9c43-72f482652a88")
+	)
+	(text "RK3576 Core B2B (J2-J5), eDP_40P,\nBacklight FET (Q3) & WiFi/BT (U18)\n(21 components)"
+		(exclude_from_sim no)
+		(at 38.1 43.18 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+			)
+			(justify left top)
+		)
+		(uuid "6ac4bf36-8a28-4c6e-aa5c-624e24c2c48b")
+	)
+	(text "RS232 (U21/U24), UART Headers (CN2-CN11),\nSS8050 Drivers (Q1/Q2) & Buttons\n(53 components)"
+		(exclude_from_sim no)
+		(at 38.1 124.46 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+			)
+			(justify left top)
+		)
+		(uuid "94640cb6-a61f-4267-9499-a6b86fc602d9")
+	)
+	(text "USB3/Type-C/CH334F Hub (U25/X2), ESD\n(D7/D8/D109-111) & ES8388/PAM8006 Audio\n(84 components)"
+		(exclude_from_sim no)
+		(at 157.48 83.82 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+			)
+			(justify left top)
+		)
+		(uuid "a004fd55-52dc-4c5d-a4f1-823e2684c519")
+	)
+	(text "Gigabit Ethernet PHY (RTL8211F U3), 25MHz\nX1, Magnetics (L4) & RJ45\n(52 components)"
+		(exclude_from_sim no)
+		(at 38.1 83.82 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+			)
+			(justify left top)
+		)
+		(uuid "ca19cc39-dcbf-44d2-8044-777a2e44cd0b")
+	)
+	(sheet
+		(at 35.56 38.1)
+		(size 99.06 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "005aa6a5-0582-479f-a930-fa58318a2360")
+		(property "Sheetname" "01_Core_B2B"
+			(at 35.56 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_Core_B2B.kicad_sch"
+			(at 35.56 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3576_BaseBoard_V03"
+				(path "/04d35a46-28d8-44f9-916c-9f7ec8442a09"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 154.94 38.1)
+		(size 99.06 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "44259f5e-00d5-425d-9d3f-dca99c66fb2f")
+		(property "Sheetname" "02_Power_RTC"
+			(at 154.94 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_Power_RTC.kicad_sch"
+			(at 154.94 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3576_BaseBoard_V03"
+				(path "/04d35a46-28d8-44f9-916c-9f7ec8442a09"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.56 78.74)
+		(size 99.06 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "544b07ec-9e1e-4aac-9214-c03d78905075")
+		(property "Sheetname" "03_Ethernet_PHY"
+			(at 35.56 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_Ethernet_PHY.kicad_sch"
+			(at 35.56 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3576_BaseBoard_V03"
+				(path "/04d35a46-28d8-44f9-916c-9f7ec8442a09"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.56 119.38)
+		(size 99.06 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5858495a-c585-4b10-9a0f-a64b5ce7613e")
+		(property "Sheetname" "05_UART_IO_Misc"
+			(at 35.56 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_UART_IO_Misc.kicad_sch"
+			(at 35.56 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3576_BaseBoard_V03"
+				(path "/04d35a46-28d8-44f9-916c-9f7ec8442a09"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 154.94 78.74)
+		(size 99.06 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "abcebe6f-bd7e-4f99-9a45-5e5e38570888")
+		(property "Sheetname" "04_USB_Audio"
+			(at 154.94 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_USB_Audio.kicad_sch"
+			(at 154.94 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3576_BaseBoard_V03"
+				(path "/04d35a46-28d8-44f9-916c-9f7ec8442a09"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

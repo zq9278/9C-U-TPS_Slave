@@ -1,0 +1,120 @@
+(footprint "HY2.0_4P_SMT_RA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "28331e0f-4a99-475b-9734-8e643a0b3a12")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "HY2.0_4P_SMT_RA"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7cec3b60-ac6f-4f86-8d7e-5cdef6a163ac")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "afa27a0b-081c-4e99-a268-550d3ce53cb8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b47d141d-c5d4-478b-a3df-c3a5673322af")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -5.97 -5.569998)
+		(end 5.97 5.369999)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "388e0fab-de9c-4403-a728-962fc24845ca")
+	)
+	(fp_rect
+		(start -5.95 -5.549999)
+		(end 5.95 5.35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "46ebcfe7-4df3-475f-ae15-f5b08b1b6e8c")
+	)
+	(pad "1" smd rect
+		(at -2.999999 3.85)
+		(size 1.2 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "1d1b298d-1493-4fcc-a050-ea64f69af3d9")
+	)
+	(pad "2" smd rect
+		(at -0.999999 3.85)
+		(size 1.2 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "34cae5de-1506-48bd-911c-8ceb27c4803b")
+	)
+	(pad "3" smd rect
+		(at 1 3.85)
+		(size 1.2 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "f4f0d3f1-b3e0-4797-aea4-1693b896df71")
+	)
+	(pad "4" smd rect
+		(at 3 3.85)
+		(size 1.2 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "1b48d14a-c987-4c12-bcde-a968cfdaf598")
+	)
+	(pad "5" thru_hole oval
+		(at -5.2 -3.849999)
+		(size 1.5 3.4)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "d1f7582c-8ce7-4a0e-aa3c-e0314a809aee")
+	)
+	(pad "6" thru_hole oval
+		(at 5.2 -3.849999)
+		(size 1.5 3.4)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "0842769f-a6ba-4b6a-833d-583b08291407")
+	)
+	(embedded_fonts no)
+)

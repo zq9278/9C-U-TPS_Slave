@@ -1,0 +1,95 @@
+(footprint "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL_v3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "54183231-5b9c-442a-8d6d-e1a386f601a7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL_v3"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4182d231-ec29-42f6-8b48-ee05af130e49")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "458074df-3df4-4b8b-b036-5824771a94e3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "538df992-9108-48f8-9f62-3e6a31b276d5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.00076 -1.766993)
+		(end 1.000759 1.133686)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "3fc253f6-d2e3-42eb-8ff3-bf40fbd11041")
+	)
+	(fp_rect
+		(start -1.00076 -1.766993)
+		(end 1.000759 1.133686)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "bd19f667-359d-4872-b9d0-3cb23e2317bf")
+	)
+	(pad "1" smd rect
+		(at -0.65024 0.633306)
+		(size 0.70104 1.00076)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d47cfffb-ccff-457c-b1c1-d298ebba442e")
+	)
+	(pad "2" smd rect
+		(at 0.650239 0.633306)
+		(size 0.70104 1.00076)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "3db0c80b-2638-4ee3-a269-68e209ee8ad5")
+	)
+	(pad "3" smd rect
+		(at 0 -1.266613)
+		(size 0.70104 1.00076)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "51a813ec-711e-40a1-a2f0-7cad1ea1ed6b")
+	)
+	(embedded_fonts no)
+)

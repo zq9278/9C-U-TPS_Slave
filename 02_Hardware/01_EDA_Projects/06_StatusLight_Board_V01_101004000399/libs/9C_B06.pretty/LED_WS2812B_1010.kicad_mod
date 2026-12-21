@@ -1,0 +1,102 @@
+(footprint "LED_WS2812B_1010"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "87096426-34a8-4fd5-a8a9-1feda3bf7431")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "LED_WS2812B_1010"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe9f914d-e134-4226-8446-298b45a98128")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c4f5e210-9062-48fe-bef1-21f37257be20")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f57f963a-5e60-43ee-9a6f-3cb21ec136da")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.849947 -0.849946)
+		(end 0.849946 0.849947)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1f67f919-eadd-4080-93e9-ef50feb20ec7")
+	)
+	(fp_rect
+		(start -0.649947 -0.649946)
+		(end 0.649946 0.649947)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "51dfb12b-ba13-4ef3-9bb3-409bc70fc01c")
+	)
+	(pad "1" smd rect
+		(at -0.424942 -0.424687)
+		(size 0.450011 0.450011)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "5e189f98-6164-4cc6-9ec0-2320fa4a9671")
+	)
+	(pad "2" smd rect
+		(at 0.424941 -0.424941)
+		(size 0.450011 0.450011)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "b7e5fcb4-3f7f-4eca-bde1-344168ddb559")
+	)
+	(pad "3" smd rect
+		(at -0.424942 0.424942)
+		(size 0.450011 0.450011)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "383ae11a-aaa8-4286-a93d-235caa732105")
+	)
+	(pad "4" smd rect
+		(at 0.424941 0.424942)
+		(size 0.450011 0.450011)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "a52a14ef-4ca9-4f36-9e61-e1c5cec86e85")
+	)
+	(embedded_fonts no)
+)

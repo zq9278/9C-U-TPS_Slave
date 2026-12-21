@@ -1,0 +1,26 @@
+(kicad_symbol_lib
+  (version 20241209)
+  (generator "kicad_symbol_editor")
+  (generator_version "10.0")
+  	(symbol "SW_DPDT_6P"
+  		(pin_names (offset 1.016))
+  		(exclude_from_sim no)
+  		(in_bom yes)
+  		(on_board yes)
+  		(property "Reference" "S" (at -7.62 6.99 0) (effects (font (size 1.27 1.27)) (justify left)))
+  		(property "Value" "SW_DPDT_6P" (at -7.62 -6.99 0) (effects (font (size 1.27 1.27)) (justify left)))
+  		(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  		(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  		(symbol "SW_DPDT_6P_0_1"
+  			(rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+  		)
+  		(symbol "SW_DPDT_6P_1_1"
+  			(pin passive line (at -12.70 2.54 0) (length 5.08) (name "NO_A" (effects (font (size 1.143 1.143)))) (number "1" (effects (font (size 1.143 1.143)))))
+  			(pin passive line (at -12.70 0.00 0) (length 5.08) (name "COM_A" (effects (font (size 1.143 1.143)))) (number "2" (effects (font (size 1.143 1.143)))))
+  			(pin passive line (at -12.70 -2.54 0) (length 5.08) (name "NC_A" (effects (font (size 1.143 1.143)))) (number "3" (effects (font (size 1.143 1.143)))))
+  			(pin passive line (at 12.70 2.54 180) (length 5.08) (name "NO_B" (effects (font (size 1.143 1.143)))) (number "6" (effects (font (size 1.143 1.143)))))
+  			(pin passive line (at 12.70 0.00 180) (length 5.08) (name "COM_B" (effects (font (size 1.143 1.143)))) (number "5" (effects (font (size 1.143 1.143)))))
+  			(pin passive line (at 12.70 -2.54 180) (length 5.08) (name "NC_B" (effects (font (size 1.143 1.143)))) (number "4" (effects (font (size 1.143 1.143)))))
+  		)
+  	)
+)

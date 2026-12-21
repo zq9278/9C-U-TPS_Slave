@@ -1,0 +1,7 @@
+DRC Rules Export File for PCB: D:\Project\9C-U-TPS\hardware\rk3576\9C-U-TPS_RK3576_BaseBoard_V1_3\rk3576-bottom.pcbdoc
+RuleKind=Clearance|RuleName=Stitching GND|Scope=Board|Minimum=5.00
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0
+RuleKind=SolderMaskExpansion|RuleName=IsVia|Scope=Board|Minimum=1.00
+RuleKind=SolderMaskExpansion|RuleName=Not IsVia|Scope=Board|Minimum=1.00
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=4.00
+RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=4.00

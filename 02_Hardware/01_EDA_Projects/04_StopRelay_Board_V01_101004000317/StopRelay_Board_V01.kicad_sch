@@ -1,0 +1,2089 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3a54b8a0-a7e7-4d28-928b-50e3fe1fad36")
+	(paper "A4")
+	(title_block
+		(title "9C-U-TPS Emergency Stop Relay Board")
+		(date "2026-12-21")
+		(rev "V01")
+		(company "Hunan Jiuchen Intelligent Medical Equipment Co., Ltd.")
+		(comment 1 "Part Number: 101004000317")
+		(comment 2 "2-Layer HV AC Relay PCB (50x50 mm) | Seahan1/kicad-agent 100% Directly Wired")
+	)
+	(lib_symbols
+		(symbol "9C_B04:Relay_JQX13FA_DPDT"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "K"
+				(at -10.16 9.53 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Relay_JQX13FA_DPDT"
+				(at -10.16 -9.53 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Relay_JQX13FA_DPDT_0_1"
+				(rectangle
+					(start -10.16 7.62)
+					(end 10.16 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Relay_JQX13FA_DPDT_1_1"
+				(pin passive line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "NC1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -2.54 180)
+					(length 5.08)
+					(name "NC2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "COM1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -2.54 0)
+					(length 5.08)
+					(name "COM2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 5.08 180)
+					(length 5.08)
+					(name "NO1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 2.54 180)
+					(length 5.08)
+					(name "NO2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 5.08 0)
+					(length 5.08)
+					(name "COIL_A"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 2.54 0)
+					(length 5.08)
+					(name "COIL_B"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_02x02_Odd_Even"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x02_Odd_Even"
+				(at 1.27 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, double row, 02x02, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_02x02_Odd_Even_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 3.81 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 198.12 25.4)
+		(end 256.54 149.86)
+		(stroke
+			(width 0.2032)
+			(type dash)
+			(color 70 155 240 0.9)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1769b33d-bb8a-400e-9874-6e3a29648c9c")
+	)
+	(rectangle
+		(start 114.3 25.4)
+		(end 180.34 149.86)
+		(stroke
+			(width 0.2032)
+			(type dash)
+			(color 70 155 240 0.9)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1c780afc-102e-443e-970a-d73e2d9ce6e3")
+	)
+	(rectangle
+		(start 20.32 25.4)
+		(end 76.2 149.86)
+		(stroke
+			(width 0.2032)
+			(type dash)
+			(color 70 155 240 0.9)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "96dc5946-b09d-42b4-a5bb-77fe4a2315ea")
+	)
+	(text "3. Switched AC Out"
+		(exclude_from_sim no)
+		(at 200.66 26.924 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+				(color 96 180 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "12531305-88f6-43eb-bf0d-b005d7d7b932")
+	)
+	(text "P1: Mains | P2: Dual-NC E-Stop"
+		(exclude_from_sim no)
+		(at 22.86 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 140 175 215 1)
+			)
+			(justify left top)
+		)
+		(uuid "240f0a45-b5e6-4af8-97aa-d0cecb871d28")
+	)
+	(text "1. 220V AC & E-Stop In"
+		(exclude_from_sim no)
+		(at 22.86 26.924 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+				(color 96 180 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "636c6c39-8a13-419a-b0c9-fb99ce5a2e87")
+	)
+	(text "K1=AC_L, K2=AC_N (Paralleled)"
+		(exclude_from_sim no)
+		(at 116.84 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 140 175 215 1)
+			)
+			(justify left top)
+		)
+		(uuid "752318b0-c8e8-4ef9-89e8-5ec6a5f26e20")
+	)
+	(text "2. Dual-Pole AC Relays"
+		(exclude_from_sim no)
+		(at 116.84 26.924 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+				(color 96 180 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "c4a0266e-4ed5-4596-9cc8-8fcac4fd05fd")
+	)
+	(text "MEDICAL SAFETY & DESIGN NOTES (101004000317 V01 - IEC 60601-1 2xMOPP REVIEW REQUIRED):\n- Dual-pole 220V AC mains cutoff: K1 switches Live (L), K2 switches Neutral (N); both DPDT poles paralleled.\n- E-Stop loop (P2): Dual-NC E-Stop switch breaks AC_L/AC_N feed to K1/K2 220VAC coils simultaneously.\n- PCB includes 3x closed 1.5mm HV isolation milled slots + heavy solder-mask tinning windows on AC busbars."
+		(exclude_from_sim no)
+		(at 22.86 152.4 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+				(color 96 180 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "d570e27d-9546-437c-b2a6-09491e4839ad")
+	)
+	(text "To 12V Medical PSU"
+		(exclude_from_sim no)
+		(at 200.66 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 140 175 215 1)
+			)
+			(justify left top)
+		)
+		(uuid "dbfab039-6d78-4455-bdda-a77a85047f2b")
+	)
+	(junction
+		(at 193.04 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2efde0fb-5ebc-4294-ae07-5247530040fe")
+	)
+	(junction
+		(at 91.44 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "445f0e4a-5b3a-40c8-a5b2-20e41fef4934")
+	)
+	(junction
+		(at 91.44 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "83259c01-05e9-4c01-83da-b56de909627b")
+	)
+	(junction
+		(at 99.06 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "85ec111c-fc04-4764-b6e5-ec094290853d")
+	)
+	(junction
+		(at 193.04 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc4ae058-54c6-46b0-97a8-2133e90a6dff")
+	)
+	(junction
+		(at 86.36 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce12644b-3a1d-41fb-85da-cc40b77773dc")
+	)
+	(junction
+		(at 193.04 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7db1f6a-7bb0-4d94-a53a-1ac85dce4da2")
+	)
+	(junction
+		(at 104.14 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc1b5b82-4bf3-421b-bfd7-56a762d67b0f")
+	)
+	(junction
+		(at 193.04 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5aed892-6f24-4c6d-93fa-d7dd26ceeefc")
+	)
+	(junction
+		(at 86.36 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f4f4c75a-bd4b-4e2a-8dde-6a6747e863df")
+	)
+	(no_connect
+		(at 162.56 129.54)
+		(uuid "3e73cc88-ad26-4022-9a91-3fe4be297711")
+	)
+	(no_connect
+		(at 162.56 127)
+		(uuid "4918e720-5eb0-49f3-ae36-86d9f11db405")
+	)
+	(no_connect
+		(at 162.56 71.12)
+		(uuid "c28acfa0-8649-4c55-ad60-597a48023b15")
+	)
+	(no_connect
+		(at 162.56 68.58)
+		(uuid "ea3f5d8c-3d61-4e83-a9ed-255da47ea1bc")
+	)
+	(wire
+		(pts
+			(xy 193.04 66.04) (xy 223.52 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0efe9d54-3e1b-485b-ae7b-3e3fd148940e")
+	)
+	(wire
+		(pts
+			(xy 162.56 121.92) (xy 193.04 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1154555e-a61e-4f3f-b6df-d6ad9713e833")
+	)
+	(wire
+		(pts
+			(xy 99.06 124.46) (xy 132.08 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "168c4567-4e66-4687-bb52-32700f83059d")
+	)
+	(wire
+		(pts
+			(xy 91.44 127) (xy 91.44 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16c3208d-050f-43a2-a27c-3164997887fd")
+	)
+	(wire
+		(pts
+			(xy 104.14 101.6) (xy 104.14 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20771e93-16bc-4380-bcb8-43a144c01c2b")
+	)
+	(wire
+		(pts
+			(xy 193.04 66.04) (xy 193.04 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "240c96bb-1afb-40eb-83f7-d74a5a1bbf94")
+	)
+	(wire
+		(pts
+			(xy 162.56 124.46) (xy 193.04 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "255b6929-03de-4924-949f-cab60dc9b81f")
+	)
+	(wire
+		(pts
+			(xy 86.36 45.72) (xy 86.36 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26353aa2-20a3-433d-a0e3-f532a614ac80")
+	)
+	(wire
+		(pts
+			(xy 86.36 68.58) (xy 86.36 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2742a529-7d25-4d70-a155-17cbf6bc7f9a")
+	)
+	(wire
+		(pts
+			(xy 104.14 101.6) (xy 104.14 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f525a5e-fd73-481e-9c79-29164bd6505b")
+	)
+	(wire
+		(pts
+			(xy 162.56 63.5) (xy 193.04 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3892b03a-f618-478c-b97b-1dc191a091d8")
+	)
+	(wire
+		(pts
+			(xy 193.04 68.58) (xy 223.52 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38f93109-9310-4241-9b05-16fa2372c6a2")
+	)
+	(wire
+		(pts
+			(xy 86.36 71.12) (xy 132.08 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c22166c-1da5-42e2-8834-22fdd70e5081")
+	)
+	(wire
+		(pts
+			(xy 193.04 63.5) (xy 193.04 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d64eca7-4ba3-428d-826a-d4ea97452fea")
+	)
+	(wire
+		(pts
+			(xy 193.04 127) (xy 193.04 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70920435-e788-4df0-9aa8-3e347902d45b")
+	)
+	(wire
+		(pts
+			(xy 86.36 68.58) (xy 132.08 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "720e9724-a94a-4f27-8b59-e88edb540bb2")
+	)
+	(wire
+		(pts
+			(xy 99.06 86.36) (xy 99.06 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81ce20bf-8d5f-48a5-af53-c305c937a056")
+	)
+	(wire
+		(pts
+			(xy 104.14 66.04) (xy 132.08 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8690f2c4-30c9-4a8f-b2bc-3facd2d5dd2d")
+	)
+	(wire
+		(pts
+			(xy 91.44 129.54) (xy 132.08 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "879d7841-71a3-4eda-84f9-6df5ac83b646")
+	)
+	(wire
+		(pts
+			(xy 43.18 104.14) (xy 33.02 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88c5ea12-5ae5-45c6-8720-fcb74b529c59")
+	)
+	(wire
+		(pts
+			(xy 48.26 45.72) (xy 86.36 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89d209a7-eb66-45ac-8c5d-e35ae44b78ba")
+	)
+	(wire
+		(pts
+			(xy 33.02 104.14) (xy 33.02 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98a2954d-f3ec-4a6a-89da-4a97b4230477")
+	)
+	(wire
+		(pts
+			(xy 162.56 66.04) (xy 193.04 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a00fd09-509b-4e1f-853f-f4bc4af408bd")
+	)
+	(wire
+		(pts
+			(xy 48.26 48.26) (xy 91.44 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e2d32a9-27f9-4d63-b39d-327423170311")
+	)
+	(wire
+		(pts
+			(xy 193.04 127) (xy 223.52 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6812212-f1cc-49d2-bb4e-5ca8fd31f9f9")
+	)
+	(wire
+		(pts
+			(xy 43.18 101.6) (xy 33.02 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7345fa8-ea93-4e54-afba-3d82e808a447")
+	)
+	(wire
+		(pts
+			(xy 193.04 121.92) (xy 193.04 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8a533ab-f232-499e-a887-98ef91c821bd")
+	)
+	(wire
+		(pts
+			(xy 99.06 86.36) (xy 99.06 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aeb50fc1-11c4-4892-b40e-d87f9dede3d7")
+	)
+	(wire
+		(pts
+			(xy 193.04 124.46) (xy 223.52 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af0ec75d-9a6b-42a0-abf9-2d2d3b2f8aa9")
+	)
+	(wire
+		(pts
+			(xy 193.04 129.54) (xy 223.52 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b343239a-af33-4420-8d95-be998f1c4507")
+	)
+	(wire
+		(pts
+			(xy 99.06 63.5) (xy 132.08 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b732f699-db5c-412c-b185-3dfcd257583d")
+	)
+	(wire
+		(pts
+			(xy 55.88 101.6) (xy 104.14 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b97d4a4c-f2ad-47bf-9e2c-cd42a0a19072")
+	)
+	(wire
+		(pts
+			(xy 193.04 68.58) (xy 193.04 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3970580-4cfb-470e-b4eb-173e425d54f6")
+	)
+	(wire
+		(pts
+			(xy 193.04 124.46) (xy 193.04 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c642929d-1e49-46ee-ab70-90b43cd697ab")
+	)
+	(wire
+		(pts
+			(xy 91.44 127) (xy 132.08 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c879ae5a-13c3-4294-a60d-554e9c92467d")
+	)
+	(wire
+		(pts
+			(xy 104.14 121.92) (xy 132.08 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce272794-7daf-45b6-a7a0-d2b780cfe12a")
+	)
+	(wire
+		(pts
+			(xy 33.02 101.6) (xy 33.02 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d44e84e8-12aa-466b-840c-fc1fce601fb5")
+	)
+	(wire
+		(pts
+			(xy 33.02 114.3) (xy 91.44 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4730e50-00a5-4a18-8616-91c594d92357")
+	)
+	(wire
+		(pts
+			(xy 86.36 71.12) (xy 86.36 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d72c3316-7bb6-4eaf-b682-7f42ec59b494")
+	)
+	(wire
+		(pts
+			(xy 91.44 48.26) (xy 91.44 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eca9066b-95d2-4877-8476-bef4c449cfb8")
+	)
+	(wire
+		(pts
+			(xy 33.02 86.36) (xy 99.06 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3b176ff-2b72-4a61-a008-340e4c844956")
+	)
+	(wire
+		(pts
+			(xy 86.36 104.14) (xy 55.88 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4228b98-1260-4e71-a3a5-84f6b65438a2")
+	)
+	(wire
+		(pts
+			(xy 193.04 71.12) (xy 223.52 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9f17d29-0500-439c-b118-21bdec0972b0")
+	)
+	(label "AC_N_IN"
+		(at 60.96 48.26 0)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left bottom)
+		)
+		(uuid "3378c43f-9bbf-4381-96da-1404d3d766a6")
+	)
+	(label "AC_L_IN"
+		(at 60.96 45.72 0)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left bottom)
+		)
+		(uuid "73ca5772-98a1-40e0-a338-9cd0db9dff7f")
+	)
+	(label "ESTOP_L_COIL"
+		(at 116.84 63.5 0)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left bottom)
+		)
+		(uuid "8b5935f9-9e63-43d8-a409-96a52494ed09")
+	)
+	(label "AC_N_OUT"
+		(at 200.66 124.46 0)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left bottom)
+		)
+		(uuid "91775470-14bf-4f2a-a5d3-0a11f235483d")
+	)
+	(label "ESTOP_N_COIL"
+		(at 116.84 66.04 0)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left bottom)
+		)
+		(uuid "dfa67cac-1afd-4115-9b4c-fc6daae4a295")
+	)
+	(label "AC_L_OUT"
+		(at 200.66 66.04 0)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left bottom)
+		)
+		(uuid "fffb0ed6-1c6f-4c73-80ba-ff41f150135d")
+	)
+	(symbol
+		(lib_id "9C_B04:Relay_JQX13FA_DPDT")
+		(at 147.32 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "55c7aace-5a01-4358-85ab-6c16a24571fc")
+		(property "Reference" "K2"
+			(at 137.16 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "JQX-13FA"
+			(at 137.16 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "9C_B04:JQX-13FA_Slotted"
+			(at 147.32 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "220V AC Coil DPDT 10A Power Relay (Neutral Pole)"
+			(at 147.32 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "JQX-13FA-220VAC"
+			(at 147.32 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "7e910c74-eb7a-4eee-8809-0b08b5d9464c")
+		)
+		(pin "8"
+			(uuid "55791177-5f93-4a01-8aa8-b8c0a6020bb2")
+		)
+		(pin "3"
+			(uuid "af7e50f1-9735-4a93-8944-18f7ca6a5bca")
+		)
+		(pin "4"
+			(uuid "a0eefbe6-a068-4e6b-b608-b2097088a661")
+		)
+		(pin "5"
+			(uuid "6a39f2f0-1e51-42f3-8c42-224471c9eaa7")
+		)
+		(pin "6"
+			(uuid "42f84364-36b9-4d40-be64-0f0068337f35")
+		)
+		(pin "1"
+			(uuid "ec65f941-3439-441d-af06-1328c36ca764")
+		)
+		(pin "2"
+			(uuid "489d00ef-2506-4790-b0b5-a832a7cbeb5b")
+		)
+		(instances
+			(project "StopRelay_Board_V01"
+				(path "/3a54b8a0-a7e7-4d28-928b-50e3fe1fad36"
+					(reference "K2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 228.6 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6fa51f49-6d81-470e-89a6-65607ac415e9")
+		(property "Reference" "P3"
+			(at 226.06 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B3P-VH_AC_L_OUT"
+			(at 226.06 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "9C_B04:VH3.96_3P"
+			(at 228.6 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3.96mm 3-Pin Paralleled AC_L Output Header"
+			(at 228.6 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B3P-VH(LF)(SN)"
+			(at 228.6 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc02632f-cab2-47f7-97f9-b930a80d4fa6")
+		)
+		(pin "2"
+			(uuid "8d2e2aa3-a5d2-4710-a5b2-b645569337aa")
+		)
+		(pin "3"
+			(uuid "aab0f2f8-0415-49b2-8618-8ef6ec04e028")
+		)
+		(instances
+			(project "StopRelay_Board_V01"
+				(path "/3a54b8a0-a7e7-4d28-928b-50e3fe1fad36"
+					(reference "P3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x02_Odd_Even")
+		(at 48.26 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e11236d-1df5-4fa5-89e6-1102bb94a26c")
+		(property "Reference" "P2"
+			(at 43.18 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ZX-5557_ESTOP"
+			(at 43.18 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "9C_B04:5557_2x2_Vertical"
+			(at 48.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.2mm 2x2 Dual-NC Emergency Stop Switch Harness"
+			(at 48.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ZX-5557-2x2"
+			(at 48.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "86ba479c-9820-4530-aeeb-37c3e0a73a89")
+		)
+		(pin "2"
+			(uuid "b35450b7-7df4-43b3-b760-c893da512773")
+		)
+		(pin "3"
+			(uuid "915e625f-15a8-4b05-b79b-ec2500a1564b")
+		)
+		(pin "4"
+			(uuid "8884d9b6-a9b5-4a6b-bca4-6e1e78d5a507")
+		)
+		(instances
+			(project "StopRelay_Board_V01"
+				(path "/3a54b8a0-a7e7-4d28-928b-50e3fe1fad36"
+					(reference "P2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 228.6 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "90b6b9c2-6073-42ed-a202-d59f3ee17b1b")
+		(property "Reference" "P4"
+			(at 226.06 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B3P-VH_AC_N_OUT"
+			(at 226.06 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "9C_B04:VH3.96_3P"
+			(at 228.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3.96mm 3-Pin Paralleled AC_N Output Header"
+			(at 228.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B3P-VH(LF)(SN)"
+			(at 228.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "695e72c2-4bec-4627-bee4-3530a2279960")
+		)
+		(pin "2"
+			(uuid "65fb7948-0480-470c-bffc-c89e06737386")
+		)
+		(pin "3"
+			(uuid "5350b2c9-afbb-4ae0-8938-0bd5ea69312e")
+		)
+		(instances
+			(project "StopRelay_Board_V01"
+				(path "/3a54b8a0-a7e7-4d28-928b-50e3fe1fad36"
+					(reference "P4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "9C_B04:Relay_JQX13FA_DPDT")
+		(at 147.32 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d2cddc32-a615-4353-81ce-af95a1fc3709")
+		(property "Reference" "K1"
+			(at 137.16 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "JQX-13FA"
+			(at 137.16 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "9C_B04:JQX-13FA_Slotted"
+			(at 147.32 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "220V AC Coil DPDT 10A Power Relay (Live Pole)"
+			(at 147.32 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "JQX-13FA-220VAC"
+			(at 147.32 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "496d5358-307c-4de1-b51a-e409240dcf7c")
+		)
+		(pin "8"
+			(uuid "5d89fa14-9dc5-4dd9-b92b-a6dd956db08b")
+		)
+		(pin "3"
+			(uuid "f55b75be-2c03-43e2-9006-e23ae0ecebd6")
+		)
+		(pin "4"
+			(uuid "dd921aa7-a83e-4a54-800e-fd24d25903f0")
+		)
+		(pin "5"
+			(uuid "3ec1b334-4da1-46b2-bc23-5fc62c4506d0")
+		)
+		(pin "6"
+			(uuid "e1e65c5c-e143-4b3f-87da-8125a346aee4")
+		)
+		(pin "1"
+			(uuid "a7808f57-68db-4fbc-9494-b3502be04063")
+		)
+		(pin "2"
+			(uuid "cb4a96de-08f8-456e-b54c-060763e787ae")
+		)
+		(instances
+			(project "StopRelay_Board_V01"
+				(path "/3a54b8a0-a7e7-4d28-928b-50e3fe1fad36"
+					(reference "K1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 43.18 45.72 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f7b68951-3b86-4d82-9e5c-a88704f0f763")
+		(property "Reference" "P1"
+			(at 39.37 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B2P3-VH_AC_IN"
+			(at 39.37 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "9C_B04:VH3.96_3P_SkipMid"
+			(at 43.18 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3.96mm 2-Pin HV AC Mains Input Header (skip-pin)"
+			(at 43.18 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2P3-VH(LF)(SN)"
+			(at 43.18 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "acadb4a2-8c8f-4503-89d5-f3da528b0a0e")
+		)
+		(pin "2"
+			(uuid "773a8814-f1e9-4554-9698-3a4a55ebfd7d")
+		)
+		(instances
+			(project "StopRelay_Board_V01"
+				(path "/3a54b8a0-a7e7-4d28-928b-50e3fe1fad36"
+					(reference "P1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

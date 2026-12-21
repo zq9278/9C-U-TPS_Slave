@@ -1,0 +1,10 @@
+Output: Generates pick and place files
+Type  : Pick Place
+From  : Variant [[No Variations]] of Project [rk3576-bottom.PrjPcb]
+   Generated File[Pick Place for rk3576-bottom.csv]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 16:12:28 On 2026/7/30

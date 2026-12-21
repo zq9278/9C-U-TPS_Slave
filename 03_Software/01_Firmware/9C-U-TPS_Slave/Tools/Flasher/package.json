@@ -5,7 +5,7 @@
   "main": "main.cjs",
   "scripts": {
     "start": "electron .",
-    "test": "node --test backend.test.cjs powermanage.test.cjs publisher.test.cjs platform.test.cjs",
+    "test": "node --test backend.test.cjs powermanage.test.cjs publisher.test.cjs platform.test.cjs autotune.test.cjs",
     "package": "python ../../scripts/package_flasher.py"
   },
   "devDependencies": {

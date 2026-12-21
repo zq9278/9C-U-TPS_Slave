@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [SAT01_StopRelay_V1_0.PrjPcb]
+   Generated File[SAT01_StopRelay_V1_0-RoundHoles.TXT]
+   Generated File[SAT01_StopRelay_V1_0-SlotHoles.TXT]
+   Generated File[SAT01_StopRelay_V1_0.LDP]
+   Generated File[SAT01_StopRelay_V1_0.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 10:53:14 On 2026/1/15

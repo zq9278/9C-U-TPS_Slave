@@ -17,6 +17,15 @@ if(!app.requestSingleInstanceLock()) {app.quit();} else {
   const programmer=new Programmer({payload});
   const powerProgrammer=new PowerProgrammer({payload});
   const publisher=new Publisher({settingsFile:path.join(app.getPath('userData'),'publisher.json'),records:path.join(app.getPath('documents'),'TPS130-Published')});
+  const motorProfilesFile=path.join(app.getPath('userData'),'motor-profiles.json');
+  function readMotorProfiles(){
+    if(!fs.existsSync(motorProfilesFile))return [];
+    try{const list=JSON.parse(fs.readFileSync(motorProfilesFile,'utf8'));return Array.isArray(list)?list.slice(0,50):[];}catch{return [];}
+  }
+  function writeMotorProfiles(list){
+    fs.mkdirSync(path.dirname(motorProfilesFile),{recursive:true});
+    fs.writeFileSync(motorProfilesFile,JSON.stringify(list.slice(0,50),null,2),'utf8');
+  }
   let win, active=null, chosenJLink=findJLink();
   const emit=(event,data)=>{if(win&&!win.isDestroyed())win.webContents.send('event',event,data);};
   const rtt=new Rtt((event,data)=>{if(event==='rtt-state'&&!data&&active==='rtt'&&!rtt.child)active=null;emit(event,data);});
@@ -116,8 +125,33 @@ if(!app.requestSingleInstanceLock()) {app.quit();} else {
     if(action==='save-recording'||action==='save-csv'){
       if(!arg||typeof arg.content!=='string'||Buffer.byteLength(arg.content)>20*1024*1024)throw Error('导出数据超限');
       const ext=action==='save-csv'?'csv':'json';
-      const d=await dialog.showSaveDialog(win,{defaultPath:(arg.kind==='stability'?'TPS130-stability-report.':'TPS130-session.')+ext,filters:[{name:'TPS130 data',extensions:[ext]}]});
+      const prefix=arg.kind==='stability'?'TPS130-stability-report.':arg.kind==='autotune'?'TPS130-motor-autotune.':'TPS130-session.';
+      const d=await dialog.showSaveDialog(win,{defaultPath:prefix+ext,filters:[{name:'TPS130 data',extensions:[ext]}]});
       if(!d.canceled)fs.writeFileSync(d.filePath,arg.content,'utf8');return !d.canceled;
+    }
+    if(action==='motor-profiles-list'){return readMotorProfiles();}
+    if(action==='motor-profiles-save'){
+      if(!arg||typeof arg!=='object'||typeof arg.motorLabel!=='string'||!arg.motorLabel.trim()||!arg.profiles||typeof arg.profiles!=='object')
+        throw Error('电机档案格式无效');
+      const entry={...arg,id:String(arg.id||Date.now()),motorLabel:arg.motorLabel.trim().slice(0,48),savedAt:new Date().toISOString()};
+      if(Buffer.byteLength(JSON.stringify(entry))>200*1024)throw Error('单个电机档案过大');
+      for(const p of Object.values(entry.profiles)){
+        for(const stage of ['rise','hold','pulse']){
+          const g=p?.[stage];
+          if(!g||!['kp','ki','kd'].every(k=>Number.isFinite(Number(g[k]))&&Number(g[k])>=0&&Number(g[k])<=1000))
+            throw Error('电机档案包含无效 PID 增益');
+        }
+      }
+      const list=readMotorProfiles().filter(x=>x.id!==entry.id);
+      list.unshift(entry);
+      writeMotorProfiles(list);
+      return list;
+    }
+    if(action==='motor-profiles-delete'){
+      if(typeof arg!=='string'||!arg.trim())throw Error('档案 ID 无效');
+      const list=readMotorProfiles().filter(x=>x.id!==arg);
+      writeMotorProfiles(list);
+      return list;
     }
     if(action==='load-recording'){
       const d=await dialog.showOpenDialog(win,{title:'打开TPS130调试记录',properties:['openFile'],filters:[{name:'Session',extensions:['json']}]});
@@ -196,6 +230,16 @@ if(!app.requestSingleInstanceLock()) {app.quit();} else {
         })()`);
         if(!stagesOkay)throw Error('Stage PID table / read-all / per-stage write / error feedback failed');
         console.log('PASS: six stage groups, sequential read-all, acknowledged stage write, curve linkage and failure dialog');
+        const autotuneOkay=await win.webContents.executeJavaScript(`(() => {
+          if(!document.getElementById('autotune-panel')||!document.getElementById('autotune-start').disabled)return false;
+          if(typeof MotorAutoTune?.identifyMotorPlant!=='function'||typeof MotorAutoTune?.MotorAutoTuneRunner!=='function')return false;
+          renderAutotuneResult({motorLabel:'smoke-motor',config:{route:3,targetMmHg:200},plant:{km:4.0,ku:3.2,pwm0:25,deadTimeS:0.1,tauLeakS:20,leakDropRate:10,tauVentS:0.5,rate30:20,rate40:60,rate50:100,pwmEq:27.5,intermittentHold:true,minDutyFraction:0.5,fitR2:0.99,strengthGrade:'正常',warnings:[]},profiles:{1:{profile:1,measured:true,rise:{kp:0.3,ki:0.02,kd:0},hold:{kp:0.37,ki:0.08,kd:0},pulse:{kp:0.24,ki:0,kd:0}}},verification:{ok:true,pass:true,riseTimeS:1.7,overshootPct:1.6,overshootMmHg:3.2,steadyErrorMmHg:1.5,ripplePpMmHg:3.8,avgPwm:30}});
+          const ok=!document.getElementById('autotune-metrics').hidden&&document.getElementById('autotune-report').textContent.includes('smoke-motor')&&document.documentElement.scrollWidth<=document.documentElement.clientWidth+1;
+          renderAutotuneResult(null);
+          return ok;
+        })()`);
+        if(!autotuneOkay)throw Error('Motor autotune UI smoke test failed');
+        console.log('PASS: motor autotune panel renders characteristics, report and preserves viewport width');
         const successOkay=await win.webContents.executeJavaScript(`(() => {showSuccess('烧录成功','界面测试预览；未连接探针或实际烧录。');const d=document.getElementById('success-dialog');const okay=d.open && document.getElementById('success-title').textContent==='烧录成功';document.getElementById('success-close').click();return okay && !d.open;})()`);
         if(!successOkay)throw Error('Success modal failed');
         console.log('PASS: success modal opens and closes');

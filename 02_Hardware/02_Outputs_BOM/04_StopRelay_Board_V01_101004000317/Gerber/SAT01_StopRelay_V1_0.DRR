@@ -1,0 +1,17 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: SAT01_StopRelay_V1_0.PcbDoc   2026/1/15  10:53:14
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : SAT01_StopRelay_V1_0-RoundHoles.TXT
+ASCII SlotHoles File : SAT01_StopRelay_V1_0-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      1mm (39mil)                                               Slot              16        PTH        284.51mm (11.20inch)
+T2      1.65mm (65mil)                                            Round             8         PTH        84.92mm (3.34inch)
+T3      1.8mm (71mil)                                             Round             4         PTH        13.90mm (0.55inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              28
+
+Total Processing Time (hh:mm:ss) : 00:00:00

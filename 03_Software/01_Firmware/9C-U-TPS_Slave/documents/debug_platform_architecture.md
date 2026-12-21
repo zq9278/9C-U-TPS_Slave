@@ -84,3 +84,9 @@ JSON报告包含身份、配置、结论、统计、最多1000条事件和每秒
 稳定性测试将设备压力kPa乘以7.5006168270417后用于全部阈值判断、统计、事件、实时卡片、曲线和导出。温度保持°C，其他工作台和固件通信不改单位。platform/stability.js提供channelsFor与convertSample，不修改原始快照。报告schema=2，channels标注unit、sourceUnit和scale，trace与config.limits采用显示单位。
 
 测试页提供四路实时卡片、时长/快照/事件/最大数据间隔摘要，以及最小/最大/均值/总体标准差/峰峰值/越限快照数表格。两张实时曲线仅显示本次测试完整有效快照，最多18000点；全程统计不受历史容量限制。30秒至10分钟可切换时间窗口，断连、重启和长间隔断开曲线；过期或结束值明确标记。停止或到时结束后曲线固定在结束时间，开始新测试清空旧曲线与统计。无设备不生成模拟数据。
+
+## 电机一键自整定（platform/autotune.js）
+
+工作台新增 `platform/autotune.js`（与 `core.js`、`stability.js` 同属公共平台层，自动随 `package_flasher.py` 打包），复用现有 RTT 协议（`pid get/set/stream/hold` + `status`），在不改动 MCU 业务协议的前提下完成：低/中/高 PWM 建压激励 → 闭阀 0‰ 漏气辨识 → 放气阀校验 → FOPDT/死区参数拟合（`PWM₀, Km, Ku, L, τ_leak, τ_vent`）→ SIMC 三阶段压力 PID 综合（升压/保压/脉冲 + 可选单/双眼容积比同步推导）→ 闭环实测验证与必要时单轮自动微调。
+
+运行期间与手动保压、手动控泵、手动 PID 写入及稳定性测试互斥；中止、断连或触发软件过压保护（`min(target+65, 480) mmHg`）立即发送 `pid hold 0 0` 并恢复备份 PID。主进程通过 `motor-profiles-list/save/delete` 将电机特性档案保存在 Electron `userData/motor-profiles.json`，供后续一键下发或复制 C 代码固化至固件。

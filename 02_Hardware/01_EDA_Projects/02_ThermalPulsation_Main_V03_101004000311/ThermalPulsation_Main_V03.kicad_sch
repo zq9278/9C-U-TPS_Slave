@@ -1,0 +1,299 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ce491a1b-1b22-4093-a574-9e7cd0761e8b")
+	(paper "A4")
+	(title_block
+		(title "9C-U-TPS Thermal Pulsation Main Controller (Top Sheet)")
+		(date "2026-12-21")
+		(rev "V03")
+		(company "Hunan Jiuchen Intelligent Medical Equipment Co., Ltd.")
+		(comment 1 "Part Number: 101004000311")
+		(comment 2 "4-Layer PCB (82x82 mm, 274 parts) | Seahan1/kicad-agent + 9C-TPS100-Slave.ioc Verified")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 22.86 25.4)
+		(end 274.32 134.62)
+		(stroke
+			(width 0.2032)
+			(type dash)
+			(color 70 155 240 0.9)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3f8bf8a7-daad-4497-997b-ab6f7fc17f95")
+	)
+	(text "9C-U-TPS Slave Controller Architecture (4 Functional Sub-Sheets)"
+		(exclude_from_sim no)
+		(at 25.4 26.924 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+				(color 96 180 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "1285a064-8d72-4a61-a24c-acf2bd490b42")
+	)
+	(text "STM32G070RBT6 MCU, EEPROM (U2),\n12V->5V->3.3VD/3.3VA Power & SWD/OLED\n(74 components)"
+		(exclude_from_sim no)
+		(at 38.1 45.72 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+			)
+			(justify left top)
+		)
+		(uuid "1e5df5d9-2cc1-49b2-9262-844d15add397")
+	)
+	(text "ADS1248 24-bit RTD ADC (U3), Dual Pressure\nSensors (U11/U16) & Dual RS232 (U10)\n(54 components)"
+		(exclude_from_sim no)
+		(at 157.48 45.72 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+			)
+			(justify left top)
+		)
+		(uuid "93c9bd91-e7a3-4ffa-9037-8f83a9abd1c2")
+	)
+	(text "JSM27524 Dual Gate Driver (U12), Q3-Q6\nValves/Pumps, L5-L8 Chokes & P6/P9/P12\n(27 components)"
+		(exclude_from_sim no)
+		(at 157.48 91.44 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+			)
+			(justify left top)
+		)
+		(uuid "b5de8ece-0277-44df-a338-1a330434ebf5")
+	)
+	(text "Dual TPS92200 Heater Bucks (U4/U5), LM2903\nOTP (U6/U7), TLV9051 & Fuse Blow/Sense\n(119 components)"
+		(exclude_from_sim no)
+		(at 38.1 91.44 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+			)
+			(justify left top)
+		)
+		(uuid "b6d1f135-6585-41af-8803-07d6abc70449")
+	)
+	(text "9C-U-TPS THERMAL PULSATION MAIN CONTROLLER (101004000311 V03 - Seahan1/kicad-agent):\n- Pin-attached passives, wired MOSFET/BJT stages, wired Pierce crystal oscillators, continuous rail/GND decoupling banks.\n- All 64 STM32G070RBT6 pins cross-verified 100% against firmware 9C-TPS100-Slave.ioc + full BOM MPN/Description fields.\n- 4-Layer JLC04161H-7628 stackup + In1.Cu GND & In2.Cu 4-island split power zones (independent medical safety review required)."
+		(exclude_from_sim no)
+		(at 22.86 142.24 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+				(color 96 180 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "f6f92846-b37c-4052-b8ff-b062e0646187")
+	)
+	(text "274 Components | STM32G070RBT6 + ADS1248 + Dual TPS92200 + JSM27524"
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 140 175 215 1)
+			)
+			(justify left top)
+		)
+		(uuid "fe422841-5aad-41ee-a472-45e5f5f92afa")
+	)
+	(sheet
+		(at 154.94 86.36)
+		(size 101.6 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "941b778d-7434-419c-8b53-ee2db0868ff9")
+		(property "Sheetname" "04_Valves_Pumps"
+			(at 154.94 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_Valves_Pumps.kicad_sch"
+			(at 154.94 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ThermalPulsation_Main_V03"
+				(path "/ce491a1b-1b22-4093-a574-9e7cd0761e8b"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.56 40.64)
+		(size 101.6 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b46a9f72-f49a-4830-ae0d-174491ce6a89")
+		(property "Sheetname" "01_MCU_Core_Power"
+			(at 35.56 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_MCU_Core_Power.kicad_sch"
+			(at 35.56 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ThermalPulsation_Main_V03"
+				(path "/ce491a1b-1b22-4093-a574-9e7cd0761e8b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 154.94 40.64)
+		(size 101.6 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c678a839-b586-4fb1-ba7d-9c68dd647505")
+		(property "Sheetname" "02_RTD_Pressure_RS232"
+			(at 154.94 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_RTD_Pressure_RS232.kicad_sch"
+			(at 154.94 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ThermalPulsation_Main_V03"
+				(path "/ce491a1b-1b22-4093-a574-9e7cd0761e8b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.56 86.36)
+		(size 101.6 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e41b4dbb-a44d-4d8f-8935-08d7225361fc")
+		(property "Sheetname" "03_Heater_Ch1_Ch2"
+			(at 35.56 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_Heater_Ch1_Ch2.kicad_sch"
+			(at 35.56 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ThermalPulsation_Main_V03"
+				(path "/ce491a1b-1b22-4093-a574-9e7cd0761e8b"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

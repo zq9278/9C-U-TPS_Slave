@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: D:\Project\9C-U-TPS\hardware\rk3576\9C-U-TPS_RK3576_BaseBoard_V1_3\rk3576-bottom.pcbdoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=rk3576-bottom-roundholes.txt|DrillLayers=gtl,gp1,g1,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=rk3576-bottom-slotholes.txt|DrillLayers=gtl,gp1,g1,gbl

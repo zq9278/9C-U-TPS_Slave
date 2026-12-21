@@ -1,0 +1,90 @@
+(footprint "CONN-TH_XH-2A_v2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6b4b9abe-acb1-4893-afbb-412e6eec2cfc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "CONN-TH_XH-2A_v2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0c2b3b9e-a40e-43d1-9ac1-6bf1c1e66a7c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01d7f80d-3bee-42fb-a99d-ab6908165ea8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0b806bda-6c70-4a6c-85a9-256b732b9c72")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.150998 -0.900049)
+		(end 2.150999 0.900049)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "96e07549-fb74-408d-badb-c102ee4c487a")
+	)
+	(fp_rect
+		(start -2.150998 -0.900049)
+		(end 2.150999 0.900049)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "bc184b20-12da-4f40-940c-bc80ce522732")
+	)
+	(pad "1" thru_hole circle
+		(at 1.25095 0)
+		(size 1.800098 1.800098)
+		(drill 1.09982)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "35be154b-033e-4aea-9672-5e43b34ff105")
+	)
+	(pad "2" thru_hole circle
+		(at -1.250949 0)
+		(size 1.800098 1.800098)
+		(drill 1.09982)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9ec01e88-8087-4412-85b2-f1e01e7928b9")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,37 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: rk3576-bottom.pcbdoc   2026/7/30  16:11:28
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : rk3576-bottom-RoundHoles.TXT
+ASCII SlotHoles File : rk3576-bottom-SlotHoles.TXT
+EIA File   : rk3576-bottom.DRL
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.3mm)                                             Round             1175      PTH        109.80inch (2788.83mm)
+T2      12mil (0.31mm)                                            Round             3         PTH        0.59inch (14.90mm)
+T3      16mil (0.399mm)                                           Round             3         PTH        2.43inch (61.72mm)
+T4      20mil (0.5mm)                                             Round             32        PTH        13.95inch (354.27mm)
+T5      24mil (0.599mm)                                           Slot              4         PTH        1.47inch (37.45mm)
+T6      25mil (0.635mm)                                           Round             6         PTH        0.22inch (5.64mm)
+T7      28mil (0.701mm)                                           Round             18        PTH        1.36inch (34.52mm)
+T8      34mil (0.851mm)                                           Round             16        PTH        2.31inch (58.56mm)
+T9      36mil (0.914mm)                                           Round             12        PTH        1.32inch (33.49mm)
+T10     39mil (1.001mm)                                           Round             8         PTH        0.72inch (18.18mm)
+T11     43mil (1.1mm)                                             Round             9         PTH        5.69inch (144.58mm)
+T12     71mil (1.801mm)                                           Round             2         PTH        0.22inch (5.50mm)
+T13     75mil (1.9mm)                                             Round             2         PTH        0.64inch (16.26mm)
+T14     94mil (2.4mm)                                             Round             4         PTH        0.96inch (24.50mm)
+T15     106mil (2.7mm)                                            Round             4         PTH        5.40inch (137.10mm)
+T16     124mil (3.15mm)                                           Round             3         PTH        3.99inch (101.40mm)
+T17     138mil (3.5mm)                                            Round             4         PTH        12.10inch (307.28mm)
+T18     24mil (0.599mm)                                           Round             8         NPTH       6.75inch (171.46mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              1313
+
+Two holes at same point : 1
+-----------------------
+3235,3162
+
+Total Processing Time (hh:mm:ss) : 00:00:00

@@ -1,0 +1,889 @@
+*************************************************************
+FileName = rk3576-bottom.GBR
+AutoAperture = True
+*************************************************************
+Generating : Board
+      File : rk3576-bottom_Board.gbr
+
+    Adding Layer      : Board
+
+
+Used DCodes :
+    D280
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 9
+      File : rk3576-bottom_Mechanical_9.gbr
+
+    Adding Layer      : Mechanical 9
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 13
+      File : rk3576-bottom_Mechanical_13.gbr
+
+    Adding Layer      : Mechanical 13
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 6
+      File : rk3576-bottom_Mechanical_6.gbr
+
+    Adding Layer      : Mechanical 6
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+    D14
+    D16
+    D24
+    D192
+    D255
+    D274
+    D275
+    D276
+    D277
+    D278
+    D279
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 15
+      File : rk3576-bottom_Mechanical_15.gbr
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D18
+    D274
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 5
+      File : rk3576-bottom_Mechanical_5.gbr
+
+    Adding Layer      : Mechanical 5
+
+
+Used DCodes :
+    D10
+    D11
+    D16
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 8
+      File : rk3576-bottom_Mechanical_8.gbr
+
+    Adding Layer      : Mechanical 8
+
+
+Used DCodes :
+    D274
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 7
+      File : rk3576-bottom_Mechanical_7.gbr
+
+    Adding Layer      : Mechanical 7
+
+
+Used DCodes :
+    D274
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 4
+      File : rk3576-bottom_Mechanical_4.gbr
+
+    Adding Layer      : Mechanical 4
+
+
+Used DCodes :
+    D10
+    D11
+    D16
+*************************************************************
+
+*************************************************************
+Generating : Board Shape
+      File : rk3576-bottom_Board_Shape.gbr
+
+    Adding Layer      : Board Shape
+
+
+Used DCodes :
+    D10
+    D11
+    D18
+    D272
+    D273
+*************************************************************
+
+*************************************************************
+Generating : Board Outline Layer
+      File : rk3576-bottom_Keep-out.gbr
+
+    Adding Layer      : Board Outline Layer
+
+
+Used DCodes :
+    D272
+    D280
+*************************************************************
+
+*************************************************************
+Generating : Bottom Paste Mask Layer
+      File : rk3576-bottom_Paste_Bot.gbr
+
+    Adding Layer      : Bottom Paste Mask Layer
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D28
+    D30
+    D35
+    D50
+    D56
+    D240
+    D241
+    D242
+    D243
+    D244
+    D247
+    D248
+    D249
+    D250
+    D251
+    D252
+*************************************************************
+
+*************************************************************
+Generating : Top Paste Mask Layer
+      File : rk3576-bottom_Paste_Top.gbr
+
+    Adding Layer      : Top Paste Mask Layer
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D25
+    D26
+    D27
+    D28
+    D29
+    D30
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+    D44
+    D45
+    D46
+    D47
+    D48
+    D49
+    D50
+    D51
+    D52
+    D53
+    D54
+    D55
+    D56
+    D57
+    D58
+    D59
+    D60
+    D61
+    D62
+    D63
+    D64
+    D65
+    D66
+    D67
+    D68
+    D69
+    D70
+*************************************************************
+
+*************************************************************
+Generating : Board Layer Stack Bottom Solder
+      File : rk3576-bottom_Soldermask_Bot.gbr
+
+    Adding Layer      : Board Layer Stack Bottom Solder
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D71
+    D75
+    D76
+    D77
+    D80
+    D82
+    D86
+    D108
+    D115
+    D141
+    D143
+    D144
+    D145
+    D146
+    D147
+    D148
+    D149
+    D150
+    D151
+    D152
+    D153
+    D154
+    D155
+    D156
+    D157
+    D158
+    D159
+    D258
+    D259
+    D260
+    D261
+    D262
+    D263
+    D264
+    D265
+    D266
+    D267
+    D268
+    D269
+    D270
+    D271
+*************************************************************
+
+*************************************************************
+Generating : Board Layer Stack Top Solder
+      File : rk3576-bottom_Soldermask_Top.gbr
+
+    Adding Layer      : Board Layer Stack Top Solder
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D71
+    D72
+    D73
+    D74
+    D75
+    D76
+    D77
+    D78
+    D79
+    D80
+    D81
+    D82
+    D83
+    D84
+    D85
+    D86
+    D87
+    D88
+    D89
+    D90
+    D91
+    D92
+    D93
+    D94
+    D95
+    D96
+    D97
+    D98
+    D99
+    D100
+    D101
+    D102
+    D103
+    D104
+    D105
+    D106
+    D107
+    D108
+    D109
+    D110
+    D111
+    D112
+    D113
+    D114
+    D115
+    D116
+    D117
+    D118
+    D119
+    D120
+    D121
+    D122
+    D123
+    D124
+    D125
+    D126
+    D127
+    D128
+    D129
+    D130
+    D131
+    D132
+    D133
+    D134
+    D135
+    D136
+    D137
+    D138
+    D139
+    D140
+    D141
+    D142
+    D143
+    D144
+    D145
+    D146
+    D147
+    D148
+    D149
+    D150
+    D151
+    D152
+    D153
+    D154
+    D155
+    D156
+    D157
+    D158
+    D159
+*************************************************************
+
+*************************************************************
+Generating : Bottom Silkscreen Layer
+      File : rk3576-bottom_Legend_Bot.gbr
+
+    Adding Layer      : Bottom Silkscreen Layer
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D17
+    D18
+    D20
+    D22
+*************************************************************
+
+*************************************************************
+Generating : Top Silkscreen Layer
+      File : rk3576-bottom_Legend_Top.gbr
+
+    Adding Layer      : Top Silkscreen Layer
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+    D14
+    D15
+    D16
+    D17
+    D18
+    D19
+    D20
+    D21
+    D22
+    D23
+    D24
+*************************************************************
+
+*************************************************************
+Generating : Top Pad Master
+      File : rk3576-bottom_Pads_Top.gbr
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D25
+    D26
+    D27
+    D28
+    D29
+    D30
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+    D44
+    D45
+    D46
+    D47
+    D48
+    D49
+    D50
+    D51
+    D52
+    D55
+    D56
+    D57
+    D58
+    D59
+    D60
+    D61
+    D62
+    D64
+    D65
+    D66
+    D67
+    D68
+    D69
+    D70
+    D161
+    D162
+    D163
+    D164
+    D165
+    D166
+    D167
+    D168
+    D169
+    D170
+    D171
+    D172
+    D173
+    D174
+    D175
+    D176
+    D177
+    D178
+    D179
+    D180
+    D181
+    D182
+    D183
+    D184
+    D185
+    D186
+    D198
+    D199
+    D200
+    D201
+    D202
+    D203
+    D204
+    D205
+    D206
+    D207
+    D208
+    D209
+    D210
+    D211
+    D212
+    D213
+    D214
+    D215
+    D216
+*************************************************************
+
+*************************************************************
+Generating : Bottom Pad Master
+      File : rk3576-bottom_Pads_Bot.gbr
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D28
+    D30
+    D35
+    D50
+    D56
+    D161
+    D162
+    D163
+    D165
+    D198
+    D200
+    D201
+    D202
+    D203
+    D204
+    D205
+    D206
+    D207
+    D208
+    D209
+    D210
+    D211
+    D212
+    D213
+    D214
+    D215
+    D216
+    D240
+    D241
+    D242
+    D243
+    D244
+    D245
+    D246
+    D247
+    D248
+    D249
+    D250
+    D251
+    D252
+    D257
+*************************************************************
+
+*************************************************************
+Generating : Bottom Layer
+      File : rk3576-bottom_Copper_Signal_Bot.gbr
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D10
+    D11
+    D15
+    D19
+    D28
+    D30
+    D35
+    D50
+    D56
+    D161
+    D162
+    D163
+    D165
+    D187
+    D188
+    D190
+    D191
+    D192
+    D193
+    D194
+    D195
+    D198
+    D200
+    D201
+    D202
+    D203
+    D204
+    D205
+    D206
+    D207
+    D208
+    D209
+    D210
+    D211
+    D212
+    D213
+    D214
+    D215
+    D216
+    D217
+    D218
+    D219
+    D220
+    D240
+    D241
+    D242
+    D243
+    D244
+    D245
+    D246
+    D247
+    D248
+    D249
+    D250
+    D251
+    D252
+    D253
+    D254
+    D255
+    D256
+    D257
+*************************************************************
+
+*************************************************************
+Generating : Inner2
+      File : rk3576-bottom_Copper_Signal_1.gbr
+
+    Adding Layer      : Inner2
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D19
+    D198
+    D200
+    D201
+    D202
+    D203
+    D204
+    D205
+    D206
+    D207
+    D208
+    D209
+    D210
+    D211
+    D212
+    D213
+    D214
+    D215
+    D216
+    D217
+    D218
+    D219
+    D220
+    D238
+    D239
+*************************************************************
+
+*************************************************************
+Generating : Inner1
+      File : rk3576-bottom_Copper_Plane_1.gbr
+
+    Adding Layer      : Inner1
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D132
+    D195
+    D221
+    D222
+    D223
+    D224
+    D225
+    D226
+    D227
+    D228
+    D229
+    D230
+    D231
+    D232
+    D233
+    D234
+    D235
+    D236
+    D237
+*************************************************************
+
+*************************************************************
+Generating : Top Layer
+      File : rk3576-bottom_Copper_Signal_Top.gbr
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D15
+    D16
+    D19
+    D25
+    D26
+    D27
+    D28
+    D29
+    D30
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+    D44
+    D45
+    D46
+    D47
+    D48
+    D49
+    D50
+    D51
+    D52
+    D55
+    D56
+    D57
+    D58
+    D59
+    D60
+    D61
+    D62
+    D64
+    D65
+    D66
+    D67
+    D68
+    D69
+    D70
+    D160
+    D161
+    D162
+    D163
+    D164
+    D165
+    D166
+    D167
+    D168
+    D169
+    D170
+    D171
+    D172
+    D173
+    D174
+    D175
+    D176
+    D177
+    D178
+    D179
+    D180
+    D181
+    D182
+    D183
+    D184
+    D185
+    D186
+    D187
+    D188
+    D189
+    D190
+    D191
+    D192
+    D193
+    D194
+    D195
+    D196
+    D197
+    D198
+    D199
+    D200
+    D201
+    D202
+    D203
+    D204
+    D205
+    D206
+    D207
+    D208
+    D209
+    D210
+    D211
+    D212
+    D213
+    D214
+    D215
+    D216
+    D217
+    D218
+    D219
+    D220
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : rk3576-bottom_Drawing_1.gbr
+
+    Adding Drill Pair : Top Layer-Bottom Layer
+
+    Adding Layer      : Drill Drawing Layer
+
+
+Used DCodes :
+    D14
+    D19
+    D281
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : rk3576-bottom_Drillmap_1.gbr
+
+    Adding Drill Pair : Top Layer-Bottom Layer
+
+    Adding Layer      : Drill Guide
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Profile
+      File : rk3576-bottom_Profile.gbr
+
+
+Used DCodes :
+    D282
+*************************************************************
+

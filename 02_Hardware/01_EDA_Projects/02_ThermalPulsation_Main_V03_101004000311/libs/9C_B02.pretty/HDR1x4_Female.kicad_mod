@@ -1,0 +1,107 @@
+(footprint "HDR1x4_Female"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "62a1f8fa-5b0a-40cf-b076-f88a32ebdea3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "HDR1x4_Female"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "468ec850-ef38-411b-9d61-2f04871d4321")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "489b5d7a-4eab-4ac2-8d97-a5e79370fccd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d474d77b-e6fb-4ef6-9151-9d13ef925e6d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4.579998 -0.77)
+		(end 4.579998 0.77)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "92a9629b-d5e5-4050-b7e0-1bd827906c50")
+	)
+	(fp_rect
+		(start -4.559998 -0.75)
+		(end 4.559998 0.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "121fc556-e20a-499d-83d4-b7cb1c32af0d")
+	)
+	(pad "1" thru_hole oval
+		(at -3.809999 0)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "f8d56d06-3965-48c0-8744-25485cad339a")
+	)
+	(pad "2" thru_hole circle
+		(at -1.269999 0)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3348422b-dc70-4c98-8426-e9ed0ace4edc")
+	)
+	(pad "3" thru_hole circle
+		(at 1.269999 0)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fa83980f-a5f9-450b-aea6-71dc57b956d5")
+	)
+	(pad "4" thru_hole circle
+		(at 3.809999 0)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7917e2c0-f3ab-405a-9707-8cf78474acea")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,20 @@
+(version 1)
+
+# JLC2L calibrated engineering constraints (per pcb-design-skill design-rules.md)
+(rule "JLC2L track width floor"
+  (constraint track_width (min 0.15mm)))
+
+(rule "JLC2L clearance floor"
+  (constraint clearance (min 0.15mm)))
+
+(rule "JLC2L via diameter floor"
+  (constraint via_diameter (min 0.55mm)))
+
+(rule "JLC2L drill floor"
+  (constraint hole_size (min 0.25mm)))
+
+(rule "JLC2L annular ring floor"
+  (constraint annular_width (min 0.125mm)))
+
+(rule "JLC2L copper to board edge"
+  (constraint edge_clearance (min 0.2mm)))

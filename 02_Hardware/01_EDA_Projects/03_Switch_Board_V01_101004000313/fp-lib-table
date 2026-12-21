@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "9C_B03")(type "KiCad")(uri "${KIPRJMOD}/libs/9C_B03.pretty")(options "")(descr "Project local footprints"))
+)

@@ -21,6 +21,7 @@ $('success-close').onclick=()=>$('success-dialog').close();
 function append(id,text){$(id).textContent=($(id).textContent+text).slice(-150000);$(id).scrollTop=$(id).scrollHeight;}
 let pumpBusy=false;
 let holdSession=0,holdBusy=false,holdTimer,holdGeneration=0;
+let autotuneRunner=null,autotuneBusy=false,lastAutotuneResult=null,savedMotorProfiles=[];
 function clearHold(){
   ++holdGeneration;
   clearTimeout(holdTimer);
@@ -88,18 +89,29 @@ $('pump-start').onclick=()=>benchPump(true);
 $('pump-stop').onclick=()=>benchPump(false);
 function render(){
   const testing=stability?.result==='RUNNING';
-  $('pump-start').disabled=!connected||!!replay||testing||pumpBusy||holdBusy||!!holdSession;
-  $('hold-start').disabled=!connected||!!replay||testing||pumpBusy||holdBusy||!!holdSession;
-  $('hold-stop').disabled=!connected||!!replay;
-  $('pump-stop').disabled=!connected||!!replay;
-  for(const id of ['pid-read','pid-write','pid-stream-on','pid-stream-off'])$(id).disabled=busy||!connected||!!replay||pidBusy||(testing&&id==='pid-write');
-  $('pid-read-all').disabled=busy||!connected||!!replay||pidBusy;
-  for(const b of document.querySelectorAll('[data-stage-action]'))b.disabled=busy||!connected||!!replay||pidBusy||(testing&&b.dataset.stageAction==='write');
-  for(const input of document.querySelectorAll('.stage-gain'))input.disabled=pidBusy||testing;
-  $('stability-start').disabled=busy||!connected||!!replay||testing||pidBusy||holdBusy||!!holdSession;
+  const tuning=autotuneBusy;
+  $('pump-start').disabled=!connected||!!replay||testing||tuning||pumpBusy||holdBusy||!!holdSession;
+  $('hold-start').disabled=!connected||!!replay||testing||tuning||pumpBusy||holdBusy||!!holdSession;
+  $('hold-stop').disabled=!connected||!!replay||tuning;
+  $('pump-stop').disabled=!connected||!!replay||tuning;
+  for(const id of ['pid-read','pid-write','pid-stream-on','pid-stream-off'])$(id).disabled=busy||!connected||!!replay||pidBusy||tuning||(testing&&id==='pid-write');
+  $('pid-read-all').disabled=busy||!connected||!!replay||pidBusy||tuning;
+  for(const b of document.querySelectorAll('[data-stage-action]'))b.disabled=busy||!connected||!!replay||pidBusy||tuning||(testing&&b.dataset.stageAction==='write');
+  for(const input of document.querySelectorAll('.stage-gain'))input.disabled=pidBusy||testing||tuning;
+  $('autotune-config').disabled=tuning;
+  $('autotune-start').disabled=busy||!connected||!!replay||testing||pidBusy||pumpBusy||holdBusy||!!holdSession||tuning;
+  $('autotune-abort').disabled=!tuning;
+  $('autotune-save').disabled=tuning||!lastAutotuneResult;
+  $('autotune-export').disabled=tuning||!lastAutotuneResult;
+  $('autotune-copy-c').disabled=tuning||!lastAutotuneResult;
+  const hasSelectedProfile=!!$('autotune-profile-select')?.value;
+  $('autotune-profile-select').disabled=tuning||!savedMotorProfiles.length;
+  $('autotune-profile-apply').disabled=busy||!connected||!!replay||testing||pidBusy||tuning||!hasSelectedProfile;
+  $('autotune-profile-delete').disabled=tuning||!hasSelectedProfile;
+  $('stability-start').disabled=busy||!connected||!!replay||testing||pidBusy||holdBusy||!!holdSession||tuning;
   $('stability-stop').disabled=!testing;$('stability-config').disabled=testing;
   $('stability-export').disabled=!stability||testing;$('stability-csv').disabled=!stability||testing;
-  $('load-session').disabled=testing;$('monitor').disabled=testing||busy||!connected||!!replay;
+  $('load-session').disabled=testing||tuning;$('monitor').disabled=testing||tuning||busy||!connected||!!replay;
   for(const id of ['flash','verify'])$(id).disabled=busy||connected||!available;
   for(const id of ['power-flash','power-verify'])$(id).disabled=busy||connected||!powerAvailable;
   $('build').hidden=bundled;$('build').disabled=busy||connected;
@@ -107,7 +119,7 @@ function render(){
   for(const id of ['upload','deploy-existing','publish-settings'])$(id).disabled=busy||connected;
   for(const id of ['serial','speed'])$(id).disabled=busy||connected;
   $('connect').disabled=busy||connected||!!replay;$('disconnect').disabled=busy||!connected;
-  for(const id of ['rtt-info','rtt-status','rtt-help','check-device'])$(id).disabled=busy||!connected||!!replay;
+  for(const id of ['rtt-info','rtt-status','rtt-help','check-device'])$(id).disabled=busy||!connected||!!replay||tuning;
   $('monitor').textContent=monitoring?'暂停采集':'开始采集';
   $('record').disabled=(!connected||!!replay)&&!recording;$('record').textContent=recording?'停止录制':'开始录制';
   $('return-live').hidden=!replay;$('replay-controls').hidden=!replay;
@@ -162,12 +174,13 @@ function ingest(text){
   for(const line of decoder.feed(text)){const event=DeviceAdapter.decode(line);if(!event)continue;
     if(event.type==='pid-ack'){const job=pidPending.get(event.values.ack);if(job){clearTimeout(job.timer);pidPending.delete(event.values.ack);event.values.ok===1?job.resolve(event.values):job.reject(Error('设备拒绝参数请求：'+event.reason));}continue;}
     if(event.type==='pid-sample'){const v={...event.values};
-      const key=v.target+':'+v.profile;let history=pidHistory.get(key);if(!history){history=[];pidHistory.set(key,history);}history.push({time:event.time,deviceTick:v.tick,values:v});if(history.length>6000)history.splice(0,history.length-6000);continue;}
+      const key=v.target+':'+v.profile;let history=pidHistory.get(key);if(!history){history=[];pidHistory.set(key,history);}const rec={time:event.time,deviceTick:v.tick,values:v};history.push(rec);if(history.length>6000)history.splice(0,history.length-6000);autotuneRunner?.onPidSample(rec);continue;}
     if(event.type==='identity'){live.identity=event.values;updateIdentity();}
     if(event.type==='sample'){
       statusRetryAt=0;
       const s=live.push(event.sample);
       stability?.push(s);
+      autotuneRunner?.onStatusSample(s);
       if(recording){if(recorded.length<50000)recorded.push(s);else{recording=false;state('录制达到 50000 点上限，请保存记录');}}
       if($('check-result').dataset.pending==='1'){$('check-result').textContent=`已收到设备状态回复\n设备Tick ${s.deviceTick} · 治疗标志 ${s.running}\n设备App ${live.identity.app||'尚未收到身份回复'}`;delete $('check-result').dataset.pending;}
     }
@@ -224,9 +237,9 @@ window.tps.onEvent((event,value)=>{
   if(event==='log')append('flash-log',value);
   if(event==='progress'){const labels=['','连接、下载及校验','核对完整 Flash 回读','Flash 回读 SHA256 一致'];for(const prefix of ['','power-']){$(prefix+'progress').value=value;$(prefix+'progress-label').textContent=labels[value];}}
   if(event==='rtt-log')ingest(value);
-  if(event==='rtt-state'){connected=!!value;if(!connected){statusRetryAt=0;if(holdSession||holdBusy){clearHold();$('hold-result').textContent='RTT 已断开，固件将在续期超时后停泵放气。';}monitoring=false;recording=false;pidStream=false;stability?.disconnect();for(const job of pidPending.values()){clearTimeout(job.timer);job.reject(Error('RTT 已断开'));}pidPending.clear();live.disconnect();decoder.reset();}render();updateIdentity();draw();}
+  if(event==='rtt-state'){connected=!!value;if(!connected){statusRetryAt=0;if(autotuneRunner?.running)autotuneRunner.abort('RTT 已断开，固件将在续期超时后停泵放气');if(holdSession||holdBusy){clearHold();$('hold-result').textContent='RTT 已断开，固件将在续期超时后停泵放气。';}monitoring=false;recording=false;pidStream=false;stability?.disconnect();for(const job of pidPending.values()){clearTimeout(job.timer);job.reject(Error('RTT 已断开'));}pidPending.clear();live.disconnect();decoder.reset();}render();updateIdentity();draw();}
 });
-setInterval(async()=>{if(connected&&monitoring&&!replay&&!busy&&!pidBusy&&!polling&&Date.now()>=statusRetryAt){statusRetryAt=Date.now()+2000;try{await query('status');}catch(e){state('采集请求失败：'+e.message,true);monitoring=false;render();}}},200);
+setInterval(async()=>{if(connected&&monitoring&&!replay&&!busy&&!pidBusy&&!autotuneBusy&&!polling&&Date.now()>=statusRetryAt){statusRetryAt=Date.now()+2000;try{await query('status');}catch(e){state('采集请求失败：'+e.message,true);monitoring=false;render();}}},200);
 setInterval(()=>{
   stability?.tick();
   if(replayPlaying&&replay?.samples.length){const t=replayStart+Date.now()-replayHostStart;while(replayIndex<replay.samples.length-1&&replay.samples[replayIndex+1].time<=t)replayIndex++;if(replayIndex===replay.samples.length-1){replayPlaying=false;$('play-replay').textContent='播放';}}
@@ -312,4 +325,189 @@ for(const format of ['export','csv'])$('stability-'+format).onclick=()=>task(asy
   if(await window.tps.invoke(format==='csv'?'save-csv':'save-recording',{content,kind:'stability'}))showSuccess('报告导出成功',format==='csv'?'已导出测点统计 CSV。':'已导出配置、结果、异常事件、统计量及每秒采样记录。');
 });
 $('stability-window').onchange=drawStability;
-refresh().then(()=>state('就绪 · 等待连接设备')).catch(e=>showFailure('初始化失败',e));
+function renderAutotuneResult(result){
+  lastAutotuneResult=result||null;
+  if(!result){
+    $('autotune-metrics').hidden=true;$('autotune-report').hidden=true;
+    return;
+  }
+  const p=result.plant,v=result.verification;
+  $('autotune-metrics').hidden=false;
+  $('autotune-report').hidden=false;
+  $('autotune-m-pwm').textContent=p?`${p.pwm0}‰ / ${p.intermittentHold?`脉动 ${Math.round(p.minDutyFraction*100)}%`:p.pwmEq+'‰'}`:'—';
+  $('autotune-m-km').textContent=p?`${p.km} · ${p.rate30}→${p.rate50}`:'—';
+  $('autotune-m-dyn').textContent=p?`${Math.round(p.deadTimeS*1000)} ms / ${p.tauLeakS} s`:'—';
+  $('autotune-m-verify').textContent=v?.ok?`${v.pass?'通过':'需复核'} · ${v.overshootPct}% / ${v.ripplePpMmHg} mmHg`:'未运行闭环验证';
+  const lines=[`电机档案：${result.motorLabel}  ·  气路：${MotorAutoTune.routeLabel(result.config?.route)}  ·  目标：${result.config?.targetMmHg} mmHg`];
+  if(p){
+    lines.push(`电机特性：起动死区 PWM₀=${p.pwm0}‰ | 斜率 Km=${p.km} mmHg/s/‰ (Ku=${p.ku}) | 速率 30‰=${p.rate30} / 40‰=${p.rate40} / 50‰=${p.rate50} mmHg/s`);
+    lines.push(`气路特性：滞后 L=${Math.round(p.deadTimeS*1000)} ms | 保压漏气 τ_leak=${p.tauLeakS} s (${p.leakDropRate} mmHg/s) | 放气 τ_vent=${p.tauVentS??'—'} s | R²=${p.fitR2} | 评级：${p.strengthGrade}`);
+    if(p.warnings?.length)lines.push('诊断提示：'+p.warnings.join('；'));
+  }
+  for(const [profKey,prof] of Object.entries(result.profiles||{})){
+    const title=Number(profKey)===1?'双眼 (profile=1)':'单眼 (profile=0)';
+    const tag=prof.measured?'实测整定':'由容积比推导';
+    lines.push(`${title} [${tag}]：升压(${prof.rise.kp}, ${prof.rise.ki}, ${prof.rise.kd}) | 保压(${prof.hold.kp}, ${prof.hold.ki}, ${prof.hold.kd}) | 脉冲(${prof.pulse.kp}, ${prof.pulse.ki}, ${prof.pulse.kd})`);
+  }
+  if(v?.ok){
+    lines.push(`闭环验证${result.trimApplied?'（含自动微调复测）':''}：${v.pass?'PASS':'需复核'} | 上升时间 ${v.riseTimeS??'—'} s | 超调 ${v.overshootPct}% (${v.overshootMmHg} mmHg) | 稳态误差 ${v.steadyErrorMmHg} mmHg | 波动峰峰值 ${v.ripplePpMmHg} mmHg | 均值 PWM ${v.avgPwm}‰`);
+  }
+  if(result.note)lines.push(result.note);
+  $('autotune-report').textContent=lines.join('\n');
+}
+function renderMotorProfileList(list){
+  savedMotorProfiles=Array.isArray(list)?list:[];
+  const sel=$('autotune-profile-select');
+  const prev=sel.value;
+  sel.replaceChildren();
+  if(!savedMotorProfiles.length){
+    const o=document.createElement('option');o.value='';o.textContent='暂无已保存档案';sel.append(o);
+  }else{
+    for(const item of savedMotorProfiles){
+      const o=document.createElement('option');
+      o.value=item.id;
+      const kmText=item.plant?`Km=${item.plant.km}, PWM₀=${item.plant.pwm0}‰`:'PID 档案';
+      o.textContent=`${item.motorLabel} · ${MotorAutoTune.routeLabel(item.config?.route??3)} · ${kmText}`;
+      sel.append(o);
+    }
+    if(savedMotorProfiles.some(x=>x.id===prev))sel.value=prev;
+  }
+  render();
+}
+async function loadMotorProfiles(){
+  try{renderMotorProfileList(await window.tps.invoke('motor-profiles-list'));}catch{renderMotorProfileList([]);}
+}
+function syncAutotuneToStageTable(profiles){
+  for(const [profKey,prof] of Object.entries(profiles||{})){
+    const profileNum=Number(profKey);
+    for(const [target,name] of [[0,'rise'],[1,'hold'],[2,'pulse']]){
+      const g=pidGroups.find(x=>x.target===target&&x.profile===profileNum);
+      if(g&&prof[name])fillStage(g,{target,profile:profileNum,...prof[name]});
+    }
+  }
+}
+$('autotune-profile-select').onchange=()=>{
+  const found=savedMotorProfiles.find(x=>x.id===$('autotune-profile-select').value);
+  if(found)renderAutotuneResult(found);
+  render();
+};
+$('autotune-start').onclick=async()=>{
+  if(autotuneBusy)return;
+  const cfg={
+    route:Number($('autotune-route').value),
+    targetMmHg:Number($('autotune-target').value),
+    style:$('autotune-style').value,
+    motorLabel:$('autotune-label').value.trim(),
+    syncOtherProfile:$('autotune-sync').checked,
+    verifyClosedLoop:$('autotune-verify').checked
+  };
+  try{MotorAutoTune.validateConfig(cfg);}catch(e){showFailure('参数无效',e);return;}
+  autotuneBusy=true;
+  $('autotune-badge').textContent='辨识中';$('autotune-badge').className='tag warning';
+  $('autotune-progress').value=2;
+  $('autotune-status').textContent='正在启动电机一键自整定…';
+  render();
+  const runner=new MotorAutoTune.MotorAutoTuneRunner({
+    pidCall,
+    queryStatus:()=>query('status'),
+    getLatestStatus:()=>live.latest(),
+    getIdentity:()=>live.identity,
+    now:()=>Date.now(),
+    sleep:ms=>new Promise(r=>setTimeout(r,ms)),
+    onProgress:({pct,message})=>{
+      $('autotune-progress').value=pct;
+      $('autotune-status').textContent=message;
+      state('电机自整定：'+message);
+    }
+  });
+  autotuneRunner=runner;
+  try{
+    const result=await runner.run(cfg);
+    pidStream=true;
+    syncAutotuneToStageTable(result.profiles);
+    renderAutotuneResult(result);
+    $('autotune-badge').textContent=result.verification?.ok?(result.verification.pass?'整定通过':'已应用 · 建议复核'):'已应用';
+    $('autotune-badge').className='tag '+(result.verification?.ok&&!result.verification.pass?'warning':'');
+    $('autotune-status').textContent='电机特性辨识与三阶段 PID 自动写入已完成；可保存为档案以便下次一键下发。';
+    const holdGroup=pidGroups.find(x=>x.target===1&&x.profile===cfg.profile);
+    if(holdGroup){selectPidMode('pressure');$('pid-group').value=`1:${cfg.profile}`;fillPid();drawPid();}
+    state('电机一键自整定完成，三阶段 PID 已写入设备',false,true);
+    const p=result.plant,v=result.verification;
+    const h=result.profiles[cfg.profile].hold,r=result.profiles[cfg.profile].rise,pu=result.profiles[cfg.profile].pulse;
+    showSuccess('电机一键自整定完成',
+      `气路：${MotorAutoTune.routeLabel(cfg.route)} · 目标 ${cfg.targetMmHg} mmHg\n`+
+      `电机特性：死区 ${p.pwm0}‰ · 斜率 ${p.km} mmHg/s/‰ · 滞后 ${Math.round(p.deadTimeS*1000)} ms · 漏气 τ=${p.tauLeakS} s\n`+
+      `已写入 PID（RAM）：\n升压 (${r.kp}, ${r.ki}, ${r.kd}) / 保压 (${h.kp}, ${h.ki}, ${h.kd}) / 脉冲 (${pu.kp}, ${pu.ki}, ${pu.kd})\n`+
+      (v?.ok?`闭环实测：超调 ${v.overshootPct}% · 稳态误差 ${v.steadyErrorMmHg} mmHg · 波动 ${v.ripplePpMmHg} mmHg`:'未执行闭环验证'));
+  }catch(e){
+    $('autotune-badge').textContent='已中止';$('autotune-badge').className='tag warning';
+    $('autotune-status').textContent='电机自整定未完成：'+e.message;
+    showFailure('电机一键自整定未完成',e);
+  }finally{
+    autotuneRunner=null;autotuneBusy=false;render();draw();
+  }
+};
+$('autotune-abort').onclick=()=>{
+  if(autotuneRunner?.running){
+    $('autotune-status').textContent='正在中止并放气，恢复原有 PID 参数…';
+    autotuneRunner.abort('用户手动中止自整定');
+  }
+};
+$('autotune-save').onclick=()=>task(async()=>{
+  if(!lastAutotuneResult)return;
+  const label=$('autotune-label').value.trim()||lastAutotuneResult.motorLabel;
+  const entry={...lastAutotuneResult,id:lastAutotuneResult.id||String(Date.now()),motorLabel:label};
+  const list=await window.tps.invoke('motor-profiles-save',entry);
+  lastAutotuneResult=list[0]||entry;
+  renderMotorProfileList(list);
+  if(list[0])$('autotune-profile-select').value=list[0].id;
+  render();
+  state('电机特性档案已保存：'+label,false,true);
+  showSuccess('电机档案已保存',`${label}\n下次连接设备后可直接选择该档案一键下发全套 PID，无需再次调参。`);
+});
+$('autotune-export').onclick=()=>task(async()=>{
+  if(!lastAutotuneResult)return;
+  if(await window.tps.invoke('save-recording',{content:JSON.stringify(lastAutotuneResult,null,2),kind:'autotune'}))
+    showSuccess('导出成功','已导出电机特性辨识与 PID 自整定完整 JSON 报告。');
+});
+$('autotune-copy-c').onclick=async()=>{
+  if(!lastAutotuneResult)return;
+  const snippet=lastAutotuneResult.firmwareSnippet||MotorAutoTune.formatFirmwareSnippet(lastAutotuneResult);
+  try{
+    await navigator.clipboard.writeText(snippet);
+    state('已复制固件默认 PID C 代码片段',false,true);
+    showSuccess('已复制到剪贴板','可直接粘贴替换 Modules/Pressure/treatment_pressure_control.c 中的默认 PID 表，编译后永久生效：\n\n'+snippet);
+  }catch(e){showFailure('复制失败',e);}
+};
+$('autotune-profile-apply').onclick=async()=>{
+  if(pidBusy||autotuneBusy)return;
+  const item=savedMotorProfiles.find(x=>x.id===$('autotune-profile-select').value);
+  if(!item)return;
+  pidBusy=true;render();
+  let count=0;
+  try{
+    const confirmedProfiles={};
+    for(const [profKey,prof] of Object.entries(item.profiles||{})){
+      const profileNum=Number(profKey);
+      confirmedProfiles[profileNum]={...prof};
+      for(const [target,name] of [[0,'rise'],[1,'hold'],[2,'pulse']]){
+        const g=prof[name];
+        const v=await pidCall('set',[target,profileNum,g.kp,g.ki,g.kd]);
+        confirmedProfiles[profileNum][name]={kp:v.kp,ki:v.ki,kd:v.kd};
+        count++;
+      }
+    }
+    syncAutotuneToStageTable(confirmedProfiles);
+    renderAutotuneResult(item);
+    state(`已一键下发档案「${item.motorLabel}」的 ${count} 组压力 PID`,false,true);
+    showSuccess('电机档案 PID 下发成功',`${item.motorLabel}\n已向设备写入并回读确认 ${count} 组压力 PID 参数（RAM 临时生效）。`);
+  }catch(e){showFailure('档案 PID 下发未完成',`已完成 ${count} 组。${e.message}`);}
+  finally{pidBusy=false;render();}
+};
+$('autotune-profile-delete').onclick=()=>task(async()=>{
+  const id=$('autotune-profile-select').value;
+  if(!id)return;
+  renderMotorProfileList(await window.tps.invoke('motor-profiles-delete',id));
+  state('已删除选中的电机档案');
+});
+refresh().then(()=>loadMotorProfiles()).then(()=>state('就绪 · 等待连接设备')).catch(e=>showFailure('初始化失败',e));

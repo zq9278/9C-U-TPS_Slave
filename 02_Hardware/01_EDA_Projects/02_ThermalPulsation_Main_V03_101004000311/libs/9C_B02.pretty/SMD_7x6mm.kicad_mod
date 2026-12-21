@@ -1,0 +1,102 @@
+(footprint "SMD_7x6mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "8ff5e243-adff-44cd-9d7f-860bc904887f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "SMD_7x6mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df0ad937-c910-495c-b9ca-7e88cd981423")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "536dce93-ac60-490b-a101-caef22284aec")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a31125f7-5b90-4639-b355-2175daee4f33")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4.020099 -2.5201)
+		(end 4.020099 2.5201)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ff6ece31-61ec-40f5-b563-dc0a5f4230d7")
+	)
+	(fp_rect
+		(start -4.000099 -2.500099)
+		(end 4.000099 2.500099)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "330c0f06-352d-4e03-a913-5d9242de86b2")
+	)
+	(pad "1" smd rect
+		(at -2.7501 -1.625099)
+		(size 2.5 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "9a02ac43-8cf0-49f3-84fc-5ae822c28c5b")
+	)
+	(pad "2" smd rect
+		(at -2.750099 1.6251)
+		(size 2.5 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d1ddd5d0-6608-43c1-a78c-7db26d96387f")
+	)
+	(pad "3" smd rect
+		(at 2.7501 1.625099)
+		(size 2.5 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "a4bd035e-2ef7-4218-8721-bfb4aca63bae")
+	)
+	(pad "4" smd rect
+		(at 2.750099 -1.6251)
+		(size 2.5 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "70f40b90-243a-4856-a139-36e893de731b")
+	)
+	(embedded_fonts no)
+)

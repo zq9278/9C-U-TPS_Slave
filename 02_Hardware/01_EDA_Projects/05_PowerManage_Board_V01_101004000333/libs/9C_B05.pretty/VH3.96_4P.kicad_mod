@@ -1,0 +1,107 @@
+(footprint "VH3.96_4P"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f3b0cae5-19c4-4cb4-b7ec-92e243ec44c6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "VH3.96_4P"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cd458e63-ffe4-474f-b382-3aa97c4739a4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4d7ad64e-2340-4969-8a0f-569d1c04ce04")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "42f1a366-f84f-44b5-a091-550ab3d9f791")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -7.539999 -1.599999)
+		(end 7.54 1.599999)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c1d6a8d7-4799-4c02-a6f5-d73d0749577a")
+	)
+	(fp_rect
+		(start -7.339999 -1.4)
+		(end 7.34 1.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "fa498ce9-269d-4ef2-bced-4633386360fa")
+	)
+	(pad "1" thru_hole rect
+		(at -5.939999 0)
+		(size 2.8 2.8)
+		(drill 1.65)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "76608734-e28d-4bb4-89d6-a1827628854c")
+	)
+	(pad "2" thru_hole circle
+		(at -1.979999 0)
+		(size 2.8 2.8)
+		(drill 1.65)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "98ca4a63-69c5-46c6-b694-2c9c76e13f80")
+	)
+	(pad "3" thru_hole circle
+		(at 1.98 0)
+		(size 2.8 2.8)
+		(drill 1.65)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dcd04223-f305-4d1a-8950-95aedc95bd50")
+	)
+	(pad "4" thru_hole circle
+		(at 5.94 0)
+		(size 2.8 2.8)
+		(drill 1.65)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9fa3b6d3-6ca9-4c82-8221-a384fa8ccc39")
+	)
+	(embedded_fonts no)
+)

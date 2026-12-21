@@ -1,0 +1,35 @@
+------------------------------------------------------------------------------------------
+Gerber File Extension Report For: rk3576-bottom.GBR   2026/7/30  16:09:55
+------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------------------
+Layer Extension     Layer Description                      
+------------------------------------------------------------------------------------------
+.gbr                Top Silkscreen Layer                    
+.gbr                Top Paste Mask Layer                    
+.gbr                Board Layer Stack Top Solder            
+.gbr                Top Layer                               
+.gbr                Inner1                                  
+.gbr                Inner2                                  
+.gbr                Bottom Layer                            
+.gbr                Board Layer Stack Bottom Solder         
+.gbr                Bottom Paste Mask Layer                 
+.gbr                Bottom Silkscreen Layer                 
+.gbr                Board Shape                             
+.gbr                Mechanical 4                            
+.gbr                Mechanical 7                            
+.gbr                Mechanical 8                            
+.gbr                Mechanical 5                            
+.gbr                Mechanical 15                           
+.gbr                Mechanical 6                            
+.gbr                Mechanical 9                            
+.gbr                Board                                   
+.gbr                Mechanical 13                           
+.gbr                Board Outline Layer                     
+.gbr                Top Pad Master                          
+.gbr                Bottom Pad Master                       
+.gbr                Drill Drawing                           
+.gbr                Drill Guide                             
+.gbr                Profile                                 
+------------------------------------------------------------------------------------------
