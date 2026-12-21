@@ -1,0 +1,28 @@
+# OS metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Office / WPS temporary lock files
+~$*
+*.~*
+
+# SolidWorks / CAD temporary & lock files
+~$*.sld*
+~$*.SLD*
+
+# EDA temporary & auto-backup files (Altium / KiCad / Cadence)
+History/
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
+*.PrjPcbStructure
+*-backups/
+*.lck
+*.fp-info-cache
+
+# General temporary files
+*.tmp
+*.swp
+*.swo
