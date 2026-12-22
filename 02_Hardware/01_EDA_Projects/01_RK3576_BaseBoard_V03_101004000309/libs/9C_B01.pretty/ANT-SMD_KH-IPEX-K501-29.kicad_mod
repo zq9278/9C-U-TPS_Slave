@@ -7,7 +7,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "c754785c-c81e-494b-ab83-b58fba636b6d")
+		(uuid "d207b8e5-b5e7-41fd-b029-5416a290b9ac")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18,7 +18,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8db04456-08d4-4b47-b87b-a13cdca28d44")
+		(uuid "963b8cfa-335b-4d38-ae3b-01ddafb9886a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bbed6849-5cfe-4a30-8b2b-990b86987e92")
+		(uuid "e970df14-f16a-4130-a28d-9504f89f2bde")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "64b2712d-3c41-4517-9dc1-206db5a6f75e")
+		(uuid "b939fc9e-6d9d-4b54-b8e4-f618932a5b28")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57,7 +57,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "8aaf9872-57a4-4dba-b059-830c5040c0cd")
+		(uuid "9fb38798-f1bb-4051-b66c-da5dcbe4b654")
 	)
 	(fp_rect
 		(start -1.92532 -2.050415)
@@ -68,35 +68,35 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "ab0eaa4a-3e63-45eb-b4e9-56e4349cc4d6")
+		(uuid "90903f47-6dbb-408b-a7c0-d24f71ebafcd")
 	)
 	(pad "1" smd rect
 		(at 1.424939 0.000634)
 		(size 1.00076 1.04902)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "548f92e5-2eec-469f-9b60-07fb0272714a")
+		(uuid "91e81c83-3058-4b58-b8ce-206bb155200c")
 	)
 	(pad "2" smd rect
 		(at 0 1.499234)
 		(size 2.19964 1.09982)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "72646021-3edd-4be0-9d9a-da92804f152c")
+		(uuid "a267937f-758c-4bc2-abc9-4d59581b2399")
 	)
 	(pad "3" smd rect
 		(at 0 -1.500505)
 		(size 2.19964 1.09982)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "3bbea616-33c6-4de0-b675-30dc5bb4638c")
+		(uuid "718e4e4d-b788-4ff9-b6c3-a008a1235401")
 	)
 	(pad "4" smd rect
 		(at -1.42494 0.000634)
 		(size 1.00076 1.04902)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "95f4c87e-1263-436d-b0f9-ee627f688960")
+		(uuid "3028871d-28fa-4101-9413-778ffa6aaafb")
 	)
 	(embedded_fonts no)
 )

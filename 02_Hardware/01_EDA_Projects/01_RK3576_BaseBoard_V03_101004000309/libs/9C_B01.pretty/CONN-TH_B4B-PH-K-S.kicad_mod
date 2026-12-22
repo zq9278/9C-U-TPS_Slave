@@ -7,7 +7,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "bcf555b1-d74a-4e3d-90ff-f881ac10f2ed")
+		(uuid "141dfb78-567c-4e3b-871b-5af78f927fb0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18,7 +18,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "82489b99-657d-4564-8394-74ee71a30180")
+		(uuid "e9b473f5-ef9c-4683-9221-90fbc40841be")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f3700bce-17c7-45a2-a702-adc3fc15a33a")
+		(uuid "aee42fbe-dce8-4938-b35b-1a085005e624")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3a361a73-383c-4daf-b086-01b98c4ab160")
+		(uuid "4d89413b-6672-49a7-bd25-1df6027ce244")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57,7 +57,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "12d4de57-a6c2-4cdf-9223-593f3a038ff6")
+		(uuid "8ec98783-1736-43b6-b6a0-ad4b7c36b643")
 	)
 	(fp_rect
 		(start -0.799973 -3.799712)
@@ -68,7 +68,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "9f84ddbf-322e-4bb5-aaee-cfabadc5b9e4")
+		(uuid "5a1e8774-c9b6-4652-92e3-5cdf1705c80c")
 	)
 	(pad "1" thru_hole circle
 		(at 0 2.999739)
@@ -76,7 +76,7 @@
 		(drill 1.00076)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "9563c325-15e7-444b-b7c4-a5969ec86e11")
+		(uuid "7ffb123e-655c-48fa-a8be-fac22f49eb47")
 	)
 	(pad "2" thru_hole circle
 		(at 0 1.000759)
@@ -84,7 +84,7 @@
 		(drill 1.00076)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "162c5dd1-572f-43ea-9c39-1c7fbd8f2108")
+		(uuid "1b3e9c76-d26b-480f-826f-e9b81f916273")
 	)
 	(pad "3" thru_hole circle
 		(at 0 -1.000759)
@@ -92,7 +92,7 @@
 		(drill 1.00076)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "d42e0e24-8e2f-4adf-b13b-89642b6e8fb1")
+		(uuid "7bf39cca-054b-488d-9a07-511944905b50")
 	)
 	(pad "4" thru_hole circle
 		(at 0 -2.999739)
@@ -100,7 +100,7 @@
 		(drill 1.00076)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "7d9298eb-5a2f-43d3-a6c1-3a2faecd574c")
+		(uuid "4cc20a36-3e97-4417-9dea-d87597c43e5a")
 	)
 	(embedded_fonts no)
 )

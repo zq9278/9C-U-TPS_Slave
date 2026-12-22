@@ -7,7 +7,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "0cceff6d-5d91-49b3-9561-def485fa1f54")
+		(uuid "3ea19bb0-a965-4bf5-abac-03dd41b9cfde")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18,7 +18,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "42271ca6-e41c-408e-a33d-52fc463c0e0a")
+		(uuid "104c5f56-61f3-49aa-a91a-f75191bc2cca")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c3a70c29-c86e-46e8-a514-f190666c7900")
+		(uuid "3175c983-961e-4916-98d3-ee8616d9dfe5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c951b08d-6df2-4e88-a3fc-122e05db8795")
+		(uuid "d25ec386-a49a-43e4-86af-577c7fe42001")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57,7 +57,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "792d1add-4e09-4ac4-9537-2abe0c9ac835")
+		(uuid "bf912444-0b20-4514-a1c0-acae3e48bee1")
 	)
 	(fp_rect
 		(start -3.9499 -5.35)
@@ -68,35 +68,35 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "ee93a06e-1766-4444-b2b0-f6017dfe2ca4")
+		(uuid "fab92065-9db7-453f-90be-6b39a85a0a48")
 	)
 	(pad "1" smd rect
 		(at -1 -3.85)
 		(size 1.5 3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "6f53c60e-87f8-40da-97c9-9e36e460d7c0")
+		(uuid "5d3d3ef1-efbd-4368-a402-e72e76fdb69d")
 	)
 	(pad "2" smd rect
 		(at 1 -3.85)
 		(size 1.5 3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "9b7ecab7-b2e2-4da5-a19e-72cdb5f3da1b")
+		(uuid "cc816bd2-4c14-4d19-a54f-7aebef3c338c")
 	)
 	(pad "3" smd rect
 		(at -3.1999 3.85)
 		(size 1.5 3.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "2708ce8d-b2f7-4ea5-b8da-9e4623779e32")
+		(uuid "de6a7ed9-8d7f-4fc0-a907-761fe06f5b77")
 	)
 	(pad "4" smd rect
 		(at 3.1999 3.85)
 		(size 1.5 3.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "42f4e4ce-13f6-45af-a9f5-929ce9141523")
+		(uuid "4487a759-ecc4-446b-a4df-10a032871225")
 	)
 	(embedded_fonts no)
 )

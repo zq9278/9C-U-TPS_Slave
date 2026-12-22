@@ -7,7 +7,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "5e5e4335-bd7b-4be6-9ec7-77e6d66a0bc8")
+		(uuid "87e6edfa-4509-42f2-8faa-70493ae78e7f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18,7 +18,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ed46d5a5-1c44-4889-91a5-a8b2ec4ba18a")
+		(uuid "6fb8ff48-832d-44ab-b31f-e2c67eb83695")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4b56d07c-c4c5-4d30-9170-0241b9c873d5")
+		(uuid "4750b98f-4e04-488f-9d2e-d207470041ce")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ef1531e1-11bb-4db1-be29-0058ed2d5158")
+		(uuid "9b848f7f-9851-4914-b555-929796dd33f2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57,7 +57,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "8019ccac-7c3c-4ccf-a1f4-95313d7989cf")
+		(uuid "ec624109-9443-4e34-abe1-aeb154745c4f")
 	)
 	(fp_rect
 		(start -0.27051 -0.71628)
@@ -68,21 +68,21 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "f491f825-a037-4dd1-804f-d3173a4ec7df")
+		(uuid "5fdad0cd-c783-4fbb-b35c-16c66f3c0d49")
 	)
 	(pad "1" smd rect
 		(at 0 0.43307)
 		(size 0.54102 0.56642)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "9c65a350-c05a-424c-b10a-61e25297852b")
+		(uuid "c388b9f5-1286-4423-a9e0-4436b422b21c")
 	)
 	(pad "2" smd rect
 		(at 0 -0.43307)
 		(size 0.54102 0.56642)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "4e58dc70-2e7e-4bb0-859a-e0724c99cace")
+		(uuid "ad91a3b5-2d41-4e7d-bbd1-b7e2170c97c7")
 	)
 	(embedded_fonts no)
 )

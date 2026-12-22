@@ -7,7 +7,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "7ee13218-0664-4ec2-9e07-954659ce751a")
+		(uuid "21e11b64-72b0-4b4e-8170-c65d37ca8467")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18,7 +18,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "52f11201-a318-4ace-9469-2a118ed6379e")
+		(uuid "19e381d4-301c-4f55-bc9a-6616020f363b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "077791ad-4646-47bb-a79c-95842faca5cf")
+		(uuid "a07733c0-98ef-420a-8e72-d600a3e170b5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7507dc95-9906-47f9-aca4-4f3b6b344c6d")
+		(uuid "75a1291c-0ec4-431b-85f9-bc1c0a47c25b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57,7 +57,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "28a5eb45-1b7d-491a-a9a7-3993f151216e")
+		(uuid "c87aad14-14be-4102-80ce-1e0a95886f13")
 	)
 	(fp_rect
 		(start -3.650361 -0.649986)
@@ -68,7 +68,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "72c32554-8d26-48f7-bbc1-1027f117abbd")
+		(uuid "87e922ce-bbc5-4a6c-97ef-8ae7a18170b9")
 	)
 	(pad "1" thru_hole circle
 		(at 2.999105 0)
@@ -76,7 +76,7 @@
 		(drill 0.8509)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "0e2a1812-c1bc-472f-8693-cb1a54c0dc72")
+		(uuid "000e2408-cc25-4dc3-9531-3472fc6e1bca")
 	)
 	(pad "2" thru_hole circle
 		(at 1.000124 0)
@@ -84,7 +84,7 @@
 		(drill 0.8509)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "b714b533-dab7-4860-9df2-ea67598fc2df")
+		(uuid "73b018fa-0856-41d4-8949-30355d841f30")
 	)
 	(pad "3" thru_hole circle
 		(at -0.998855 0)
@@ -92,7 +92,7 @@
 		(drill 0.8509)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "c6082893-553d-44c1-8e3a-4e859f580d1e")
+		(uuid "87b214e1-e1a3-4379-adb0-b3b3a41fd2c5")
 	)
 	(pad "4" thru_hole circle
 		(at -3.000375 0)
@@ -100,7 +100,7 @@
 		(drill 0.8509)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "c3045c4b-c0ab-4af9-883b-4b1791a7bfa9")
+		(uuid "b27858f0-2fed-4810-8f5b-30535e54930a")
 	)
 	(embedded_fonts no)
 )
