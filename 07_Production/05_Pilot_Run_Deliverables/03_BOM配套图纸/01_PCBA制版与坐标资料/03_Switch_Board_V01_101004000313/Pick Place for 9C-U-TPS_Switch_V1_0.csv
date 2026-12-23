@@ -1,0 +1,23 @@
+Altium Designer Pick and Place Locations
+E:\project\9C-U-TPS\Hardware\9C-U-TPS_Switch_V1_0\Project Outputs for 9C-U-TPS_Switch_V1_0\Pick Place for 9C-U-TPS_Switch_V1_0.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       15/01/26
+Time:       10:45
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mm
+
+"Designator","Comment","Layer","Footprint","Center-X(mm)","Center-Y(mm)","Rotation","Description","Ref-X(mm)","Ref-Y(mm)","Pad-X(mm)","Pad-Y(mm)"
+"R4","Res Semi","TopLayer","0402(R)","5.5000mm","-2.6500mm","270","Semiconductor Resistor","5.5000mm","-2.6500mm","5.5000mm","-2.1500mm"
+"R3","Res Semi","TopLayer","0402(R)","2.6000mm","5.3000mm","0","Semiconductor Resistor","2.6000mm","5.3000mm","2.1000mm","5.3000mm"
+"R2","Res Semi","TopLayer","0402(R)","-5.5000mm","2.6500mm","90","Semiconductor Resistor","-5.5000mm","2.6500mm","-5.5000mm","2.1500mm"
+"R1","Res Semi","TopLayer","0402(R)","2.7000mm","-5.4000mm","0","Semiconductor Resistor","2.7000mm","-5.4000mm","2.2000mm","-5.4000mm"
+"D4","KT-0603W","TopLayer","0603-led","5.5000mm","0.0000mm","90","","5.5000mm","0.0000mm","5.5000mm","-0.9000mm"
+"D3","KT-0603W","TopLayer","0603-led","0.0000mm","5.3000mm","180","","0.0000mm","5.3000mm","0.9000mm","5.3000mm"
+"D2","KT-0603W","TopLayer","0603-led","-5.5000mm","0.0000mm","270","","-5.5000mm","0.0000mm","-5.5000mm","0.9000mm"
+"D1","KT-0603W","TopLayer","0603-led","0.0000mm","-5.3000mm","180","","0.0000mm","-5.3000mm","0.9000mm","-5.3000mm"
+"S1","5.8 ZSGT","TopLayer","SW-TH_6P-L8.5-W8.5-P2.50_8.5-8.5-ZS","-0.0001mm","-0.0002mm","0","电路结构:双刀双掷;自锁/无锁:自锁;安装方式:直插;触点电流:110mA;额定电压 (DC):30V;带灯:不带;作用力:1.5N;机械寿命:10万次;","0.0000mm","0.0000mm","2.4999mm","-2.7501mm"
+"P1","ZX-HY2.0-2PZZ","BottomLayer","HY2.0_4P_直","-0.0341mm","-6.9025mm","180","Header, 4-Pin","-0.0341mm","-6.9025mm","2.9659mm","-6.9025mm"

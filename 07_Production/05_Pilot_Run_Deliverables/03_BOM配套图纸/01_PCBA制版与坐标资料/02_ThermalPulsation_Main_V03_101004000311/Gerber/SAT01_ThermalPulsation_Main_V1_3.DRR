@@ -1,0 +1,19 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: SAT01_ThermalPulsation_Main_V1_3.PcbDoc   2026/7/24  13:18:18
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII Plated RoundHoles File : SAT01_ThermalPulsation_Main_V1_3-Plated.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.3mm (12mil)                                             Round             975       PTH        2448.52mm (96.40inch)
+T2      0.5mm (20mil)                                             Round             32        PTH        299.12mm (11.78inch)
+T3      0.7mm (28mil)                                             Round             20        PTH        49.05mm (1.93inch)
+T4      0.9mm (35mil)                                             Round             5         PTH        17.64mm (0.69inch)
+T5      1.8mm (71mil)                                             Round             2         PTH        5.50mm (0.22inch)
+T6      3.5mm (138mil)                                            Round             4         PTH        252.65mm (9.95inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              1038
+
+Total Processing Time (hh:mm:ss) : 00:00:00
